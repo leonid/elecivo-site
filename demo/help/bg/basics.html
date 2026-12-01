@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Проекти и ревизии · Ръководство за Elecivo</title>
+<meta name="description" content="Ориентиране, нов обект, запазване на ревизии, пренасяне на проекти.">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<link rel="alternate" hreflang="en" href="../basics.html">
+</head>
+<body>
+<header class="g-header"><a class="g-brand" href="getting-started.html"><img src="../../icon.svg" alt="" width="24" height="24">Ръководство за Elecivo</a>
+<a class="g-lang" href="../basics.html" hreflang="en" lang="en">English</a>
+</header>
+<main>
+<h1>Проекти и ревизии</h1>
+<p class="lead">Как е подреден един проект и как се пази работата ви.</p>
+<nav class="g-toc" aria-label="На тази страница">
+<p>На тази страница</p>
+<ol>
+<li><a href="#screens">Ориентиране</a></li>
+<li><a href="#start">Започнете проект</a></li>
+<li><a href="#copy">Копиране или изтриване на проект</a></li>
+<li><a href="#revisions">Запазвайте работата като ревизии</a></li>
+<li><a href="#undo">Отмяна и клавишни комбинации</a></li>
+<li><a href="#files">Пренасяне на проект без акаунт</a></li>
+</ol>
+</nav>
+<section id="screens" aria-labelledby="screens-title">
+<h2 id="screens-title">Ориентиране</h2>
+<p class="g-purpose">Менюто следва работата: проект, оферта, обект.</p>
+<ul>
+<li><b class="ui">Проект</b>: планът, помещенията и устройствата, веригите и таблото.</li>
+<li><b class="ui">Оферта</b>: сметката за материали и документите.</li>
+<li><b class="ui">Обект</b>: дневникът на работите.</li>
+</ul>
+<p>Всеки екран има собствен адрес. Запазете го в отметки, отворете го в нов раздел или го изпратете на някой, който има проекта.</p>
+<p>На телефон или таблет <b class="ui">Меню</b> горе вляво отваря менюто. Кръстчето, докосване до него или <kbd>Esc</kbd> го затваря.</p>
+<p>Името на проекта най-горе в менюто отваря панела на проекта.</p>
+<p class="g-tip">Elecivo работи без акаунт и без връзка. Всичко се пази в този браузър.</p>
+</section>
+<section id="start" aria-labelledby="start-title">
+<h2 id="start-title">Започнете проект</h2>
+<p class="g-purpose">Празен, от шаблон или от копие.</p>
+<p>Приложението се отваря на <b class="ui">Проекти</b>: вашите обекти на това устройство и два примера. <b class="ui">Демо</b> е измислен апартамент за упражнения. <b class="ui">Пилот</b> е истински. <b class="ui">Проекти</b> в началото на горната лента винаги ви връща тук.</p>
+<ol class="g-steps">
+<li>Щракнете <b class="ui">Нов проект</b> (има го и в панела на проекта).</li>
+<li>Дайте име. Изберете държавата, захранването (монофазно или трифазно) и системата на заземяване.</li>
+<li>Изберете как да започнете: празен план, <b class="ui">От шаблон</b> или <b class="ui">Бърза оферта</b>.</li>
+</ol>
+<p>Празният план чака помещения, после устройства. Устройство, което не пасва в никоя верига, получава нова: за осветление, за контакти или собствена верига за уреда.</p>
+<p>Шаблонът носи готов списък от помещения с типични устройства, вериги и допълнения в таблото: монофазен апартамент, трифазен апартамент или къща.</p>
+<p class="g-tip">Шаблоните и типичните устройства са наше проектно допускане, а не стандарт. Проверете ги с клиента и променете различното.</p>
+<p>Всяка карта на проект показва докъде е стигнал обектът. <b class="ui">Работа на обекта</b> отваря обект с екип направо в дневника на работите. На телефон се отваря там сам.</p>
+</section>
+<section id="copy" aria-labelledby="copy-title">
+<h2 id="copy-title">Копиране или изтриване на проект</h2>
+<p class="g-purpose">Използвайте обект отново или го махнете.</p>
+<ul>
+<li><b class="ui">Дублирай</b> копира последната запазена ревизия на отворения проект. Копието взима проекта, цените и екипа, но не и дневника на работите и материалите.</li>
+<li><b class="ui">Изтрий</b> маха проекта от този браузър. Копие на сървъра остава.</li>
+<li>Демото и пилотът не могат да се изтрият.</li>
+</ul>
+</section>
+<section id="revisions" aria-labelledby="revisions-title">
+<h2 id="revisions-title">Запазвайте работата като ревизии</h2>
+<p class="g-purpose">Ревизията е номерирана снимка на проекта, като издаване на чертеж.</p>
+<figure>
+<svg viewBox="0 0 480 140" role="img" aria-labelledby="fig-revisions-t fig-revisions-d">
+<title id="fig-revisions-t">Ревизии една след друга</title>
+<desc id="fig-revisions-d">Запазените ревизии r1, r2 и r3 на една линия, записи от обекта между r2 и r3 и незапазени промени след r3, които при запазване стават r4.</desc>
+<path class="f-line" d="M40 60 L300 60"/>
+<path class="f-dash" d="M300 60 L312 60"/>
+<circle class="f-dot" cx="50" cy="60" r="9"/>
+<text class="f-text f-mid f-strong" x="50" y="92">r1</text>
+<circle class="f-dot" cx="140" cy="60" r="9"/>
+<text class="f-text f-mid f-strong" x="140" y="92">r2</text>
+<circle class="f-dot" cx="290" cy="60" r="9"/>
+<text class="f-text f-mid f-strong" x="290" y="92">r3</text>
+<rect class="f-fill" x="185" y="55" width="10" height="10" transform="rotate(45 190 60)"/>
+<rect class="f-fill" x="210" y="55" width="10" height="10" transform="rotate(45 215 60)"/>
+<rect class="f-fill" x="235" y="55" width="10" height="10" transform="rotate(45 240 60)"/>
+<text class="f-small f-mid" x="215" y="92">записи от обекта</text>
+<rect class="f-dash" x="312" y="38" width="164" height="44" rx="8"/>
+<text class="f-text f-mid" x="394" y="65">Незапазени промени</text>
+<text class="f-small f-mid" x="394" y="104">Запази ревизия → r4</text>
+</svg>
+<figcaption>Промените остават незапазени, докато не запазите ревизия. Запазената ревизия никога не се променя.</figcaption>
+</figure>
+<ol class="g-steps">
+<li>Правете промени навсякъде. Горната лента показва <b class="ui">Незапазени промени</b>.</li>
+<li>Щракнете <b class="ui">Незапазени промени</b>.</li>
+<li>Напишете кратко резюме или го оставете празно, за да се ползва списъкът с промени.</li>
+<li>Щракнете <b class="ui">Запази ревизия</b>. Тя става r1, r2, r3…</li>
+</ol>
+<p>Панелът на проекта изброява всяка ревизия. <b class="ui">Възстанови</b> зарежда по-стара като незапазени промени. Запазете я и тя отново е текуща. Историята никога не се пренаписва.</p>
+<p>Работата, измерванията, материалите и изтеглените документи се записват веднага, между ревизиите. Панелът ги събира в един ред <b class="ui">записи от обекта</b>. Те никога не правят проекта незапазен.</p>
+</section>
+<section id="undo" aria-labelledby="undo-title">
+<h2 id="undo-title">Отмяна и клавишни комбинации</h2>
+<p class="g-purpose">Всяка промяна може да се върне.</p>
+<ul>
+<li><b class="ui">Отмени</b> и <b class="ui">Повтори</b> действат за всяка промяна: <b class="ui">Ctrl/⌘+Z</b> и <kbd>Ctrl/⌘+Shift+Z</kbd>.</li>
+<li>Натиснете <b class="ui">?</b> извън текстово поле за всички клавишни комбинации. <kbd>Esc</kbd> затваря списъка.</li>
+</ul>
+</section>
+<section id="files" aria-labelledby="files-title">
+<h2 id="files-title">Пренасяне на проект без акаунт</h2>
+<p class="g-purpose">Проектният файл пренася цял проект в друг браузър.</p>
+<ol class="g-steps">
+<li>Отворете панела на проекта: щракнете името на проекта най-горе в менюто.</li>
+<li>Щракнете <b class="ui">Експорт на проектен файл</b>.</li>
+<li>В другия браузър щракнете <b class="ui">Импорт на проектен файл</b> и изберете файла.</li>
+</ol>
+<ul>
+<li>Файлът съдържа само запазени ревизии. Първо запазете ревизия, за да включите промените си.</li>
+<li>Внасянето на проект, който вече имате, пита, преди да замени копието ви. Незапазените ви промени остават, върху файла.</li>
+</ul>
+</section>
+<nav class="g-pager" aria-label="Страници на ръководството">
+<a href="getting-started.html" rel="prev"><small>Назад</small>Първи стъпки с Elecivo</a>
+<a href="plan.html" rel="next"><small>Напред</small>Чертане на плана</a>
+</nav>
+</main>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Circuits and checks · Elecivo guide</title>
+<meta name="description" content="Read and change circuits, fix issues, choose the protection.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="guide.css">
+<link rel="alternate" hreflang="bg" href="bg/circuits.html">
+</head>
+<body>
+<header class="g-header"><a class="g-brand" href="getting-started.html"><img src="../icon.svg" alt="" width="24" height="24">Elecivo guide</a>
+<a class="g-lang" href="bg/circuits.html" hreflang="bg" lang="bg">Български</a>
+</header>
+<main>
+<h1>Circuits and checks</h1>
+<p class="lead">Every circuit is checked as you edit. Issues say what is wrong and how to fix it.</p>
+<nav class="g-toc" aria-label="On this page">
+<p>On this page</p>
+<ol>
+<li><a href="#table">Read the circuits</a></li>
+<li><a href="#edit">Change a circuit</a></li>
+<li><a href="#checks">Fix what the checks find</a></li>
+<li><a href="#accept">Accept a warning</a></li>
+<li><a href="#settings">Give the checks what they need</a></li>
+<li><a href="#inrush">Start-up current</a></li>
+<li><a href="#protection">Choose the protection</a></li>
+</ol>
+</nav>
+<section id="table" aria-labelledby="table-title">
+<h2 id="table-title">Read the circuits</h2>
+<p class="g-purpose"><b class="ui">Circuits</b> lists every circuit with its numbers.</p>
+<ul>
+<li>Each row: load, current, cable, breaker, voltage drop and cable capacity.</li>
+<li>On a three-phase supply, its phase too.</li>
+<li><b class="ui">Issues</b> shows only the circuits with a problem. Other issues (board, rooms, settings) are in the checks report.</li>
+</ul>
+</section>
+<section id="edit" aria-labelledby="edit-title">
+<h2 id="edit-title">Change a circuit</h2>
+<p class="g-purpose">Click a row; its editor opens on the right.</p>
+<ol class="g-steps">
+<li>Click the circuit's row.</li>
+<li>Change the cross-section (1.5 to 16 mm²), the length, the protection or the breaker.</li>
+<li>The checks run again at once. <kbd>Esc</kbd> closes the editor.</li>
+</ol>
+<ul>
+<li>A new circuit takes its load from its devices.</li>
+<li>Leave the length empty to have it estimated.</li>
+<li>A circuit with no devices left can be deleted from its editor.</li>
+</ul>
+<p class="g-tip">Defaults stay one size below the limit: lighting 1.5 mm² / C10, sockets 2.5 mm² / C16. IEC 60364 allows C16 on 1.5 mm² (method B2), but 10 A leaves a safer margin.</p>
+<p>The breaker curve for new circuits is set under <b class="ui">Distribution board</b>: C by default, or B on single-phase and C on three-phase for selectivity behind a small incomer.</p>
+</section>
+<section id="checks" aria-labelledby="checks-title">
+<h2 id="checks-title">Fix what the checks find</h2>
+<p class="g-purpose">The checks button in the top bar collects every issue.</p>
+<ul>
+<li>Each issue has a severity and, where there is one, a suggested fix.</li>
+<li><b class="ui">Show</b> opens what it is about: a circuit in its editor, a room on the plan.</li>
+<li>An RCD group issue opens the board's <b class="ui">Groups</b> with that group marked. <b class="ui">Edit groups</b> moves circuits between RCDs.</li>
+<li>The plan and the board mark what has an issue.</li>
+<li><b class="ui">Checks made</b>, at the end of the report, lists what was checked, what was not, and why.</li>
+</ul>
+</section>
+<section id="accept" aria-labelledby="accept-title">
+<h2 id="accept-title">Accept a warning</h2>
+<p class="g-purpose">Sign off a warning you judged acceptable. Errors can't be.</p>
+<ol class="g-steps">
+<li>Click <b class="ui">Accept…</b> on the warning.</li>
+<li>Write why it is acceptable.</li>
+<li>It now shows <b class="ui">Accepted</b>. Documents list it with your reason, name and date.</li>
+</ol>
+<p>If the warning's value changes, the acceptance lapses and the warning is open again. <b class="ui">Accept again for the same reason</b> signs it off at the new value.</p>
+</section>
+<section id="settings" aria-labelledby="settings-title">
+<h2 id="settings-title">Give the checks what they need</h2>
+<p class="g-purpose">Elecivo never assumes the supply. Enter measured or declared values.</p>
+<p>In <b class="ui">Project settings</b>:</p>
+<ul>
+<li>supply and earthing;</li>
+<li>ambient temperature;</li>
+<li>the earth fault loop impedance Ze at the origin;</li>
+<li>the supply protection: the breaker or fuse ahead of the board, in A per phase.</li>
+</ul>
+<p>With the supply protection entered, Elecivo also checks each phase's maximum demand, and that every RCD is protected against overload.</p>
+<p>Under <b class="ui">Supply intake</b>, say what comes before the board: the protection, where the meter is, and the incoming cable. Once the cable's length is typed, its voltage drop is added to every circuit's and its resistance to Ze. The single-line diagram and the board drawing show it, and the bill of materials buys it unless it is <b class="ui">Supplied by others</b>.</p>
+<p><b class="ui">Appearance</b>, under it in the sidebar, picks a colour scheme (Workshop, Panel or Drafting) and light, dark or the device's setting. It never changes the project or the documents.</p>
+</section>
+<section id="inrush" aria-labelledby="inrush-title">
+<h2 id="inrush-title">Start-up current</h2>
+<p class="g-purpose">Some loads draw a surge when they start.</p>
+<ul>
+<li>A light or appliance can say what it is: motor, LED driver or transformer.</li>
+<li>Elecivo warns when the surge may trip the breaker.</li>
+<li>It offers the next curve (B → C) as a fix only when the loop impedance still allows it.</li>
+</ul>
+<p class="g-tip">The start-up figures are planning assumptions. Check them against the datasheets.</p>
+</section>
+<section id="protection" aria-labelledby="protection-title">
+<h2 id="protection-title">Choose the protection</h2>
+<p class="g-purpose">Pick it under <b class="ui">Protection</b> in the circuit editor.</p>
+<table class="g-table">
+<thead><tr><th scope="col">Choice</th><th scope="col">When</th><th scope="col">On the board</th></tr></thead>
+<tbody>
+<tr><td><b class="ui">RCD + MCB</b></td><td>The usual choice. Circuits in a group share one 30 mA RCD.</td><td>1 module per breaker</td></tr>
+<tr><td><b class="ui">RCBO</b></td><td>Fridges, freezers, alarms, outdoor or bathroom circuits. A fault leaves every other circuit on.</td><td>More space, more cost</td></tr>
+<tr><td><b class="ui">MCB alone (alarm supply, no RCD)</b></td><td>Only the supply of fire or security alarm equipment whose installer asks for one without an RCD. Sockets, lighting or a bathroom on it is an error.</td><td>2 modules: a 2-pole MCB</td></tr>
+<tr><td><b class="ui">Arc fault protection (AFDD)</b></td><td>In an RCD group. Trips on a dangerous arc in a cable or connection.</td><td>2 modules, its own BOM line</td></tr>
+</tbody>
+</table>
+<ul>
+<li><b class="ui">Always on</b>: the circuit stays on when you leave: router, alarm, refrigeration.</li>
+<li><b class="ui">Away switch</b>, in the board settings: one switch after the main switch turns everything else off.</li>
+<li><b class="ui">2-pole breakers for sockets and appliances</b>: those breakers switch phase and neutral, marked “2P”. Lighting keeps single breakers.</li>
+<li><b class="ui">Neutrals straight into the RCD for groups of 1–2 circuits</b>: such a group gets no N bar. Use it only where the RCD takes two conductors per terminal.</li>
+</ul>
+</section>
+<nav class="g-pager" aria-label="Guide pages">
+<a href="plan.html" rel="prev"><small>Previous</small>Drawing the plan</a>
+<a href="board.html" rel="next"><small>Next</small>The distribution board</a>
+</nav>
+</main>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">KB-1110: One cable per final circuit</title>
+  <desc id="desc">Two ways to supply lights, sockets and heaters. In (a) three single-pole breakers on L1, L2 and L3 feed one 5-core cable to a buried joint that splits to the three loads, sharing one neutral, with 400 V between circuits. In (b) three 3-core cables each run from their own breaker straight to their load.</desc>
+  <style>
+    /*tokens*/:root{--surface:#f7f5f1;--panel:#ffffff;--ink:#202522;--muted:#555c58;--line:#ddd8cf;--accent:#9a4a26;--accent-soft:#f3e2d7;}@media (prefers-color-scheme:dark){:root{--surface:#181b19;--panel:#222624;--ink:#ecebe7;--muted:#b3b6b0;--line:#3a3f3c;--accent:#e8a27e;--accent-soft:#3a2a21;}}/*end-tokens*/
+    text{fill:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+    .h{font-size:38px;font-weight:700} .s{font-size:24px;font-weight:500} .p{font-size:28px;font-weight:700}
+    .m{font-size:22px;font-weight:600;fill:var(--muted)} .n{font-size:22px;font-weight:700}
+  </style>
+  <rect width="1200" height="900" fill="var(--surface)"/>
+  <text x="60" y="58" class="m">Elecivo · KB-1110</text>
+  <text x="1140" y="58" class="m" text-anchor="end">DRAFT • UNVERIFIED</text>
+  <text x="60" y="118" class="h">One cable per final circuit</text>
+  <path d="M60 140H1140" stroke="var(--ink)" stroke-width="2"/>
+  <path d="M600 170V780" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="8 8"/>
+  <text x="110" y="186" text-anchor="middle" class="s">L1</text>
+  <path d="M110 196V206" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <g transform="translate(110 206) scale(1.6)" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path vector-effect="non-scaling-stroke" d="M0 0L0 10M-2 11L2 11M2 5L-2 9M-2 5L2 9M-5 10L0 30M0 30V33H6V40H0V42M0 42A5 4 0 0 1 0 50M0 50L0 56" fill="none"/></g>
+  <text x="230" y="186" text-anchor="middle" class="s">L2</text>
+  <path d="M230 196V206" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <g transform="translate(230 206) scale(1.6)" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path vector-effect="non-scaling-stroke" d="M0 0L0 10M-2 11L2 11M2 5L-2 9M-2 5L2 9M-5 10L0 30M0 30V33H6V40H0V42M0 42A5 4 0 0 1 0 50M0 50L0 56" fill="none"/></g>
+  <text x="350" y="186" text-anchor="middle" class="s">L3</text>
+  <path d="M350 196V206" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <g transform="translate(350 206) scale(1.6)" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path vector-effect="non-scaling-stroke" d="M0 0L0 10M-2 11L2 11M2 5L-2 9M-2 5L2 9M-5 10L0 30M0 30V33H6V40H0V42M0 42A5 4 0 0 1 0 50M0 50L0 56" fill="none"/></g>
+  <path d="M110 296V330H230" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <path d="M230 296V330" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <path d="M350 296V330H230" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <path d="M230 330V470" fill="none" stroke="var(--accent)" stroke-width="9"/>
+  <text x="250" y="406" class="s">one 5-core cable</text>
+  <rect x="170" y="470" width="120" height="50" rx="5" fill="var(--panel)" stroke="var(--ink)" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <text x="310" y="502" class="s">buried joint</text>
+  <path d="M230 520V560H110V590" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <path d="M230 520V560H230V590" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <path d="M230 520V560H350V590" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <rect x="56" y="590" width="108" height="54" rx="5" fill="var(--panel)" stroke="var(--ink)" stroke-width="2.5"/><text x="110" y="625" text-anchor="middle" class="s">Lights</text>
+  <rect x="176" y="590" width="108" height="54" rx="5" fill="var(--panel)" stroke="var(--ink)" stroke-width="2.5"/><text x="230" y="625" text-anchor="middle" class="s">Sockets</text>
+  <rect x="296" y="590" width="108" height="54" rx="5" fill="var(--panel)" stroke="var(--ink)" stroke-width="2.5"/><text x="350" y="625" text-anchor="middle" class="s">Heaters</text>
+  <text x="60" y="690" class="p" style="fill:var(--accent)">(a) Wrong: 400 V between circuits</text>
+  <text x="60" y="728" class="s">Switch one breaker off and the others stay</text>
+  <text x="60" y="758" class="s">live in the same cable; a broken shared N</text>
+  <text x="60" y="788" class="s">puts line-to-line voltage on appliances.</text>
+  <text x="700" y="186" text-anchor="middle" class="s">L1</text>
+  <path d="M700 196V206" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <g transform="translate(700 206) scale(1.6)" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path vector-effect="non-scaling-stroke" d="M0 0L0 10M-2 11L2 11M2 5L-2 9M-2 5L2 9M-5 10L0 30M0 30V33H6V40H0V42M0 42A5 4 0 0 1 0 50M0 50L0 56" fill="none"/></g>
+  <text x="860" y="186" text-anchor="middle" class="s">L2</text>
+  <path d="M860 196V206" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <g transform="translate(860 206) scale(1.6)" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path vector-effect="non-scaling-stroke" d="M0 0L0 10M-2 11L2 11M2 5L-2 9M-2 5L2 9M-5 10L0 30M0 30V33H6V40H0V42M0 42A5 4 0 0 1 0 50M0 50L0 56" fill="none"/></g>
+  <text x="1020" y="186" text-anchor="middle" class="s">L3</text>
+  <path d="M1020 196V206" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <g transform="translate(1020 206) scale(1.6)" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path vector-effect="non-scaling-stroke" d="M0 0L0 10M-2 11L2 11M2 5L-2 9M-2 5L2 9M-5 10L0 30M0 30V33H6V40H0V42M0 42A5 4 0 0 1 0 50M0 50L0 56" fill="none"/></g>
+  <path d="M700 296V330" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <path d="M700 330V560" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <text x="716" y="450" class="s">3-core</text>
+  <rect x="646" y="560" width="108" height="54" rx="5" fill="var(--panel)" stroke="var(--ink)" stroke-width="2.5"/><text x="700" y="595" text-anchor="middle" class="s">Lights</text>
+  <path d="M860 296V330" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <path d="M860 330V560" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <text x="876" y="450" class="s">3-core</text>
+  <rect x="806" y="560" width="108" height="54" rx="5" fill="var(--panel)" stroke="var(--ink)" stroke-width="2.5"/><text x="860" y="595" text-anchor="middle" class="s">Sockets</text>
+  <path d="M1020 296V330" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <path d="M1020 330V560" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <text x="1036" y="450" class="s">3-core</text>
+  <rect x="966" y="560" width="108" height="54" rx="5" fill="var(--panel)" stroke="var(--ink)" stroke-width="2.5"/><text x="1020" y="595" text-anchor="middle" class="s">Heaters</text>
+  <text x="640" y="690" class="p">(b) Correct: one cable per circuit</text>
+  <text x="640" y="728" class="s">Each breaker isolates its own cable</text>
+  <text x="640" y="758" class="s">from its own breaker to its load.</text>
+  <text x="60" y="868" class="m">Fig. KB-1110 · 5-core cable, against 3-core cables · Concept only, not installation guidance</text>
+</svg>

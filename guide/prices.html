@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Materials and prices · Elecivo guide</title>
+<meta name="description" content="The bill of materials, your suppliers' prices and material on site.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="guide.css">
+<link rel="alternate" hreflang="bg" href="bg/prices.html">
+</head>
+<body>
+<header class="g-header"><a class="g-brand" href="getting-started.html"><img src="../icon.svg" alt="" width="24" height="24">Elecivo guide</a>
+<a class="g-lang" href="bg/prices.html" hreflang="bg" lang="bg">Български</a>
+</header>
+<main>
+<h1>Materials and prices</h1>
+<p class="lead">What to buy is counted from the design. The prices are yours.</p>
+<nav class="g-toc" aria-label="On this page">
+<p>On this page</p>
+<ol>
+<li><a href="#bom">The bill of materials</a></li>
+<li><a href="#import">Import a supplier's price list</a></li>
+<li><a href="#match">How lines are matched</a></li>
+<li><a href="#priority">Which price wins</a></li>
+<li><a href="#material">Material on site</a></li>
+</ol>
+</nav>
+<section id="bom" aria-labelledby="bom-title">
+<h2 id="bom-title">The bill of materials</h2>
+<p class="g-purpose"><b class="ui">Bill of materials</b> lists what to buy and the labour.</p>
+<ul>
+<li>Cable per cross-section, with your waste margin.</li>
+<li>Conduit, boxes and accessories. A deep box where a dimmer sits or three or more cables meet.</li>
+<li>Board equipment, with its ferrules.</li>
+</ul>
+<p class="g-tip">Default prices are planning estimates. Replace them with yours.</p>
+<p><b class="ui">Quotation</b> opens Documents, where the quotation is printed.</p>
+</section>
+<section id="import" aria-labelledby="import-title">
+<h2 id="import-title">Import a supplier's price list</h2>
+<p class="g-purpose">Use the price list your distributor sends.</p>
+<ol class="g-steps">
+<li>Under <b class="ui">Suppliers</b>, click <b class="ui">Import a price list</b>: CSV or Excel XLSX.</li>
+<li>Check the columns Elecivo guessed: code, name, price, unit, pack size. A table shows the first lines as they will be read.</li>
+<li>Say whether prices include VAT, and name the supplier.</li>
+<li>With a pack size, check <b class="ui">The price is for</b>: <em>one unit</em> or <em>one pack</em>.</li>
+</ol>
+<figure>
+<svg viewBox="0 0 480 130" role="img" aria-labelledby="fig-pack-t fig-pack-d">
+<title id="fig-pack-t">One unit or one pack</title>
+<desc id="fig-pack-d">The same cable priced two ways: 0.95 euro per metre for one unit, or 95 euro for one 100 m pack.</desc>
+<rect class="f-box" x="10" y="10" width="220" height="110" rx="8"/>
+<text class="f-small f-mid" x="120" y="38">The price is for one unit</text>
+<text class="f-text f-mid f-strong" x="120" y="74">€0.95 per m</text>
+<text class="f-small f-mid" x="120" y="100">sold in 100 m packs</text>
+<rect class="f-box" x="250" y="10" width="220" height="110" rx="8"/>
+<text class="f-small f-mid" x="360" y="38">The price is for one pack</text>
+<text class="f-text f-mid f-strong" x="360" y="74">€95.00 per pack</text>
+<text class="f-small f-mid" x="360" y="100">one pack is 100 m</text>
+</svg>
+<figcaption>The same cable either way. The line under the columns shows one item both ways, so a wrong choice shows at once.</figcaption>
+</figure>
+<p>The message after adding a list says how many BOM lines it priced.</p>
+</section>
+<section id="match" aria-labelledby="match-title">
+<h2 id="match-title">How lines are matched</h2>
+<p class="g-purpose">Common items are found by their names.</p>
+<ul>
+<li>3-core cable by its section (3x2,5).</li>
+<li>Sockets that say schuko (IP44, double).</li>
+<li>60 mm flush boxes (deep).</li>
+<li>Breakers by curve, rating and poles (C16 1P+N).</li>
+<li>RCDs and RCBOs whose rating, sensitivity and poles match your board.</li>
+</ul>
+<p class="g-tip">A name must say everything the line needs. A 1-pole C16 does not price the 1P+N C16 the BOM buys.</p>
+<p>For any other line:</p>
+<ol class="g-steps">
+<li>Click the truck button on the BOM line.</li>
+<li>Pick a suggested item, or search all your catalogues.</li>
+<li>The match is remembered for every project. Fix a wrong match the same way.</li>
+</ol>
+</section>
+<section id="priority" aria-labelledby="priority-title">
+<h2 id="priority-title">Which price wins</h2>
+<p class="g-purpose">From your own typing down to the defaults.</p>
+<ul>
+<li>A price you type on a line always wins.</li>
+<li>Then the first catalogue that has the item. Reorder catalogues to prefer a supplier.</li>
+<li>Prices are net, per metre or piece. Orders round up to whole rolls and boxes.</li>
+<li>A saved revision keeps the prices it quoted.</li>
+</ul>
+<p><b class="ui">Breakers and RCDs</b>, <b class="ui">Voltage protector</b>, <b class="ui">Contactors</b> and <b class="ui">Monitoring relays</b> each pick a manufacturer series. Its part numbers then show on the BOM, the supplier orders and the board legend. Simulate answers by the part's datasheet. A series names parts only; prices still come from your catalogues.</p>
+<p>A monitoring relay's contact switches a contactor's coil. Let the contactor carry the load, or pick a voltage protector that does.</p>
+</section>
+<section id="material" aria-labelledby="material-title">
+<h2 id="material-title">Material on site</h2>
+<p class="g-purpose">Track deliveries on the <b class="ui">Work log</b> screen, under <b class="ui">Material on site</b>.</p>
+<ul>
+<li>Log deliveries as they arrive, and what was used that the work log doesn't cover.</li>
+<li>Each line shows needed, delivered, used, on site and still to buy.</li>
+<li>By stage: <em>rough-in</em> (cable, conduit, boxes, the enclosure) and <em>second fix</em> (accessories, protection).</li>
+<li>Cable used comes from the metres pulled in the work log; accessories from the devices marked installed.</li>
+</ul>
+<p>Once deliveries are logged, the <b class="ui">Bill of materials</b> gains a <b class="ui">To buy</b> column. In <b class="ui">Documents</b>, <b class="ui">Orders for</b> picks the stage to order.</p>
+</section>
+<nav class="g-pager" aria-label="Guide pages">
+<a href="board.html" rel="prev"><small>Previous</small>The distribution board</a>
+<a href="documents.html" rel="next"><small>Next</small>Documents</a>
+</nav>
+</main>
+</body>
+</html>

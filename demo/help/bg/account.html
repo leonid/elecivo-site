@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Акаунт, синхронизация и споделяне · Ръководство за Elecivo</title>
+<meta name="description" content="Синхронизация между устройства, споделяне с екипа, контрол над данните ви.">
+<link rel="icon" href="../../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../guide.css">
+<link rel="alternate" hreflang="en" href="../account.html">
+</head>
+<body>
+<header class="g-header"><a class="g-brand" href="getting-started.html"><img src="../../icon.svg" alt="" width="24" height="24">Ръководство за Elecivo</a>
+<a class="g-lang" href="../account.html" hreflang="en" lang="en">English</a>
+</header>
+<main>
+<h1>Акаунт, синхронизация и споделяне</h1>
+<p class="lead">Акаунтът не е задължителен. Той добавя синхронизация, споделяне и резервни копия на сървъра.</p>
+<nav class="g-toc" aria-label="На тази страница">
+<p>На тази страница</p>
+<ol>
+<li><a href="#create">Създаване на акаунт</a></li>
+<li><a href="#sync">Синхронизиране на проектите</a></li>
+<li><a href="#share">Споделяне на проект</a></li>
+<li><a href="#conflicts">Когато две устройства са го променили</a></li>
+<li><a href="#data">Вашите данни</a></li>
+</ol>
+</nav>
+<section id="create" aria-labelledby="create-title">
+<h2 id="create-title">Създаване на акаунт</h2>
+<p class="g-purpose">Отворете <b class="ui">Профил и синхронизация</b>: облачето в горната лента.</p>
+<ol class="g-steps">
+<li>Създайте акаунт.</li>
+<li>Отворете връзката, която ви изпращаме по имейл, за да потвърдите адреса.</li>
+</ol>
+<p class="g-tip">Докато не потвърдите, можете да синхронизирате собствените си проекти, но никой не може да сподели проект с вас.</p>
+</section>
+<section id="sync" aria-labelledby="sync-title">
+<h2 id="sync-title">Синхронизиране на проектите</h2>
+<p class="g-purpose">На сървъра отиват само запазени ревизии.</p>
+<figure>
+<svg viewBox="0 0 480 210" role="img" aria-labelledby="fig-sync-t fig-sync-d">
+<title id="fig-sync-t">Синхронизация между устройства</title>
+<desc id="fig-sync-d">Офис компютър и телефон синхронизират запазените ревизии със сървъра. Незапазените промени остават на устройството.</desc>
+<rect class="f-hi" x="170" y="14" width="140" height="48" rx="8"/><text class="f-text f-mid" x="240" y="43">Сървър</text>
+<rect class="f-box" x="10" y="130" width="150" height="48" rx="8"/><text class="f-text f-mid" x="85" y="159">Офис</text>
+<rect class="f-box" x="320" y="130" width="150" height="48" rx="8"/><text class="f-text f-mid" x="395" y="159">Телефон</text>
+<path class="f-line" d="M170 50 L104 122"/>
+<path class="f-line" d="M310 50 L376 122"/>
+<path class="f-fill" d="M98 128 L100 116 L109 122 Z"/>
+<path class="f-fill" d="M382 128 L371 122 L380 116 Z"/>
+<text class="f-small f-mid" x="85" y="42">запазени ревизии</text>
+<text class="f-small f-mid" x="395" y="42">запазени ревизии</text>
+<text class="f-small f-mid" x="240" y="200">незапазените промени остават на всяко устройство</text>
+</svg>
+<figcaption>Всяко устройство изпраща и изтегля запазени ревизии.</figcaption>
+</figure>
+<ul>
+<li><b class="ui">Качи на сървъра</b> качва отворения проект там.</li>
+<li><b class="ui">Синхронизирай</b> изпраща и изтегля запазени ревизии.</li>
+<li>На друго устройство влезте и <b class="ui">Изтегли</b> проекта.</li>
+<li>Каталозите на доставчиците и профилът на фирмата следват акаунта ви.</li>
+</ul>
+</section>
+<section id="share" aria-labelledby="share-title">
+<h2 id="share-title">Споделяне на проект</h2>
+<p class="g-purpose">Споделяйте по имейл, с роля.</p>
+<table class="g-table">
+<thead><tr><th scope="col">Роля</th><th scope="col">Може</th></tr></thead>
+<tbody>
+<tr><td><em>Наблюдател</em></td><td>Да вижда всеки екран и да изтегля документи. Не променя нищо: екраните казват <em>Само преглед</em>. По подразбиране.</td></tr>
+<tr><td><em>Екип</em></td><td>Само да отчита работа на обекта.</td></tr>
+<tr><td><em>Редактор</em></td><td>Да променя проекта.</td></tr>
+<tr><td><em>Собственик</em></td><td>Всичко, и да споделя проекта.</td></tr>
+</tbody>
+</table>
+<p>Човекът получава имейл. Проектът стига до него, щом има потвърден акаунт с този адрес. Дотогава се вижда като <em>поканен</em> и можете да оттеглите поканата.</p>
+</section>
+<section id="conflicts" aria-labelledby="conflicts-title">
+<h2 id="conflicts-title">Когато две устройства са го променили</h2>
+<p class="g-purpose">Elecivo обединява; вие решавате там, където и двете са променили едно и също.</p>
+<ul>
+<li>Промененото само от едната страна се запазва.</li>
+<li>Където и двете са променили едно и също, изберете позиция по позиция, после <b class="ui">Обедини и качи</b>.</li>
+<li>На другото устройство се показва какво променя обединяването преди <b class="ui">Синхронизирай</b>.</li>
+<li>Заменените ревизии остават в историята и могат да се възстановят.</li>
+<li>Имате промяна, която ролята ви не може да качи? <b class="ui">Вземи версията от сървъра</b>.</li>
+</ul>
+</section>
+<section id="data" aria-labelledby="data-title">
+<h2 id="data-title">Вашите данни</h2>
+<p class="g-purpose">Вземете всичко със себе си или си тръгнете.</p>
+<p><b class="ui">Изтегли данните ми (ZIP)</b> в <b class="ui">Профил и синхронизация</b> изтегля всичко, което има акаунтът ви: данните на акаунта, каталозите, профила на фирмата, всеки проектен файл и чертежите и логата, които ползват.</p>
+<p>За да изтриете акаунта си:</p>
+<ol class="g-steps">
+<li>Щракнете <b class="ui">Изтриване на акаунта…</b> най-долу в <b class="ui">Профил и синхронизация</b>. Показва се какво би станало.</li>
+<li>Проекти, които притежавате сам, а други работят по тях, се нуждаят от нов собственик (<b class="ui">Направи собственик</b>), или ги изтривате за всички.</li>
+<li>Потвърдете с паролата си.</li>
+</ol>
+<ul>
+<li>Проектите, в които няма никой друг, си отиват с акаунта ви.</li>
+<li>В останалите името ви става „Бивш член“.</li>
+<li>Проектите на това устройство остават на него.</li>
+</ul>
+</section>
+<nav class="g-pager" aria-label="Страници на ръководството">
+<a href="documents.html" rel="prev"><small>Назад</small>Документи</a>
+<a href="site.html" rel="next"><small>Напред</small>Работа на обекта от телефон</a>
+</nav>
+</main>
+</body>
+</html>

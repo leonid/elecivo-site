@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Projects and revisions · Elecivo guide</title>
+<meta name="description" content="Find your way, start a job, save revisions, move projects.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="guide.css">
+<link rel="alternate" hreflang="bg" href="bg/basics.html">
+</head>
+<body>
+<header class="g-header"><a class="g-brand" href="getting-started.html"><img src="../icon.svg" alt="" width="24" height="24">Elecivo guide</a>
+<a class="g-lang" href="bg/basics.html" hreflang="bg" lang="bg">Български</a>
+</header>
+<main>
+<h1>Projects and revisions</h1>
+<p class="lead">How a project is organised and how your work is kept.</p>
+<nav class="g-toc" aria-label="On this page">
+<p>On this page</p>
+<ol>
+<li><a href="#screens">Find your way around</a></li>
+<li><a href="#start">Start a project</a></li>
+<li><a href="#copy">Copy or delete a project</a></li>
+<li><a href="#revisions">Save your work as revisions</a></li>
+<li><a href="#undo">Undo and shortcuts</a></li>
+<li><a href="#files">Move a project without an account</a></li>
+</ol>
+</nav>
+<section id="screens" aria-labelledby="screens-title">
+<h2 id="screens-title">Find your way around</h2>
+<p class="g-purpose">The menu follows the job: design, quote, site.</p>
+<ul>
+<li><b class="ui">Design</b>: the plan, rooms and devices, circuits and the board.</li>
+<li><b class="ui">Quote</b>: the bill of materials and the documents.</li>
+<li><b class="ui">Site</b>: the work log.</li>
+</ul>
+<p>Every screen has its own address. Bookmark it, open it in a new tab, or send it to someone who has the project.</p>
+<p>On a phone or tablet, <b class="ui">Menu</b> at the top left opens the menu. The cross, a tap beside it or <kbd>Esc</kbd> closes it.</p>
+<p>The project name at the top of the menu opens the project panel.</p>
+<p class="g-tip">Elecivo works without an account and without a connection. Everything is kept in this browser.</p>
+</section>
+<section id="start" aria-labelledby="start-title">
+<h2 id="start-title">Start a project</h2>
+<p class="g-purpose">Start empty, from a template, or from a copy.</p>
+<p>The app opens on <b class="ui">Projects</b>: your jobs on this device and two examples. <b class="ui">Demo</b> is a made-up apartment to practise on. <b class="ui">Pilot</b> is a real one. <b class="ui">Projects</b> at the start of the top bar always brings you back.</p>
+<ol class="g-steps">
+<li>Click <b class="ui">New project</b> (also in the project panel).</li>
+<li>Give it a name. Pick the country, the supply (single- or three-phase) and the earthing system.</li>
+<li>Choose how to start: an empty plan, <b class="ui">From a template</b> or <b class="ui">Quick quote</b>.</li>
+</ol>
+<p>An empty plan waits for rooms, then devices. A device that fits no circuit gets a new one: lighting, sockets or its own appliance circuit.</p>
+<p>A template brings a ready list of rooms with typical devices, circuits and board extras: a single-phase flat, a three-phase flat or a house.</p>
+<p class="g-tip">Templates and typical devices are our planning assumption, not a standard. Check them with the client and change what differs.</p>
+<p>Each project card shows where the job stands. <b class="ui">Site work</b> opens a crewed job straight on its work log. On a phone, it opens there by itself.</p>
+</section>
+<section id="copy" aria-labelledby="copy-title">
+<h2 id="copy-title">Copy or delete a project</h2>
+<p class="g-purpose">Reuse a job, or clear one out.</p>
+<ul>
+<li><b class="ui">Duplicate</b> copies the open project's last saved revision. The copy takes the design, prices and crew, not the work log or material.</li>
+<li><b class="ui">Delete</b> removes a project from this browser. A copy on the server stays.</li>
+<li>The demo and the pilot can't be deleted.</li>
+</ul>
+</section>
+<section id="revisions" aria-labelledby="revisions-title">
+<h2 id="revisions-title">Save your work as revisions</h2>
+<p class="g-purpose">A revision is a numbered snapshot, like issuing a drawing.</p>
+<figure>
+<svg viewBox="0 0 480 140" role="img" aria-labelledby="fig-revisions-t fig-revisions-d">
+<title id="fig-revisions-t">Revisions in a row</title>
+<desc id="fig-revisions-d">Saved revisions r1, r2 and r3 on a line, site records between r2 and r3, and unsaved changes after r3 that become r4 when saved.</desc>
+<path class="f-line" d="M40 60 L300 60"/>
+<path class="f-dash" d="M300 60 L312 60"/>
+<circle class="f-dot" cx="50" cy="60" r="9"/>
+<text class="f-text f-mid f-strong" x="50" y="92">r1</text>
+<circle class="f-dot" cx="140" cy="60" r="9"/>
+<text class="f-text f-mid f-strong" x="140" y="92">r2</text>
+<circle class="f-dot" cx="290" cy="60" r="9"/>
+<text class="f-text f-mid f-strong" x="290" y="92">r3</text>
+<rect class="f-fill" x="185" y="55" width="10" height="10" transform="rotate(45 190 60)"/>
+<rect class="f-fill" x="210" y="55" width="10" height="10" transform="rotate(45 215 60)"/>
+<rect class="f-fill" x="235" y="55" width="10" height="10" transform="rotate(45 240 60)"/>
+<text class="f-small f-mid" x="215" y="92">site records</text>
+<rect class="f-dash" x="312" y="38" width="164" height="44" rx="8"/>
+<text class="f-text f-mid" x="394" y="65">Unsaved changes</text>
+<text class="f-small f-mid" x="394" y="104">Save revision → r4</text>
+</svg>
+<figcaption>Edits stay unsaved until you save a revision. A saved revision never changes.</figcaption>
+</figure>
+<ol class="g-steps">
+<li>Make changes anywhere. The top bar shows <b class="ui">Unsaved changes</b>.</li>
+<li>Click <b class="ui">Unsaved changes</b>.</li>
+<li>Write a short summary, or leave it empty to use the list of changes.</li>
+<li>Click <b class="ui">Save revision</b>. It becomes r1, r2, r3…</li>
+</ol>
+<p>The project panel lists every revision. <b class="ui">Restore</b> loads an older one as unsaved changes. Save it, and it is current again. History is never rewritten.</p>
+<p>Work, tests, material and downloaded documents are saved at once, between revisions. The panel folds them into one <b class="ui">site records</b> row. They never make the design unsaved.</p>
+</section>
+<section id="undo" aria-labelledby="undo-title">
+<h2 id="undo-title">Undo and shortcuts</h2>
+<p class="g-purpose">Every edit can be taken back.</p>
+<ul>
+<li><b class="ui">Undo</b> and <b class="ui">Redo</b> work on every edit: <b class="ui">Ctrl/⌘+Z</b> and <kbd>Ctrl/⌘+Shift+Z</kbd>.</li>
+<li>Press <b class="ui">?</b> outside a text field for every keyboard shortcut. <kbd>Esc</kbd> closes the list.</li>
+</ul>
+</section>
+<section id="files" aria-labelledby="files-title">
+<h2 id="files-title">Move a project without an account</h2>
+<p class="g-purpose">A project file carries a whole project to another browser.</p>
+<ol class="g-steps">
+<li>Open the project panel: click the project name at the top of the menu.</li>
+<li>Click <b class="ui">Export project file</b>.</li>
+<li>In the other browser, click <b class="ui">Import project file</b> and pick the file.</li>
+</ol>
+<ul>
+<li>The file holds saved revisions only. Save a revision first to include your changes.</li>
+<li>Importing a project you already have asks before it replaces your copy. Your unsaved changes stay, on top of the file.</li>
+</ul>
+</section>
+<nav class="g-pager" aria-label="Guide pages">
+<a href="getting-started.html" rel="prev"><small>Previous</small>Getting started with Elecivo</a>
+<a href="plan.html" rel="next"><small>Next</small>Drawing the plan</a>
+</nav>
+</main>
+</body>
+</html>

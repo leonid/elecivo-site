@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">KB-0401: Inrush limiter after the control relay</title>
+  <desc id="desc">A DIN-rail chain from the incoming line through an MCB and a control relay to an inrush current limiter, drawn as a series resistor with a bypass contact that is open at switch-on and closes after about 0.3 seconds, feeding LED drivers. Two current traces: a tall switch-on spike without the limiter and a flattened one with it.</desc>
+  <style>
+    /*tokens*/:root{--surface:#f7f5f1;--panel:#ffffff;--ink:#202522;--muted:#555c58;--line:#ddd8cf;--accent:#9a4a26;--accent-soft:#f3e2d7;}@media (prefers-color-scheme:dark){:root{--surface:#181b19;--panel:#222624;--ink:#ecebe7;--muted:#b3b6b0;--line:#3a3f3c;--accent:#e8a27e;--accent-soft:#3a2a21;}}/*end-tokens*/
+    text{fill:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+    .h{font-size:38px;font-weight:700} .s{font-size:24px;font-weight:500} .p{font-size:28px;font-weight:700}
+    .m{font-size:22px;font-weight:600;fill:var(--muted)} .n{font-size:22px;font-weight:700}
+  </style>
+  <rect width="1200" height="900" fill="var(--surface)"/>
+  <text x="60" y="58" class="m">Elecivo · KB-0401</text>
+  <text x="1140" y="58" class="m" text-anchor="end">DRAFT • UNVERIFIED</text>
+  <text x="60" y="118" class="h">Inrush limiter after the control relay</text>
+  <path d="M60 140H1140" stroke="var(--ink)" stroke-width="2"/>
+  <path d="M230 168V198" stroke="var(--ink)" stroke-width="3" fill="none"/>
+  <text x="252" y="191.0" class="s">L in</text>
+  <g transform="translate(230 198) scale(1.6)" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path vector-effect="non-scaling-stroke" d="M0 0L0 10M-2 11L2 11M2 5L-2 9M-2 5L2 9M-5 10L0 30M0 30V33H6V40H0V42M0 42A5 4 0 0 1 0 50M0 50L0 56" fill="none"/></g>
+  <text x="280" y="250.8" class="p" style="font-size:26px">MCB</text>
+  <path d="M230 287.6V313.6" stroke="var(--ink)" stroke-width="3" fill="none"/>
+  <g transform="translate(230 313.6) scale(1.6)" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path vector-effect="non-scaling-stroke" d="M-22 13H-10V27H-22ZM-16 5L-16 13M-16 27L-16 35" fill="none"/><path vector-effect="non-scaling-stroke" d="M-10 20L-3 20" fill="none" stroke-dasharray="5 4"/><path vector-effect="non-scaling-stroke" d="M0 0L0 10M-5 10L0 30M0 30L0 40" fill="none"/></g>
+  <text x="280" y="353.6" class="p" style="font-size:26px">Control relay</text>
+  <path d="M230 377.6V403.6" stroke="var(--ink)" stroke-width="3" fill="none"/>
+  <path d="M230 403.6V437.6" stroke="var(--ink)" stroke-width="3"/>
+  <rect x="215" y="437.6" width="30" height="64" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <path d="M230 501.6V535.6" stroke="var(--ink)" stroke-width="3"/>
+  <path d="M230 417.6H310V463.6M310 487.6V521.6H230" fill="none" stroke="var(--accent)" stroke-width="3"/>
+  <path d="M310 463.6L326 487.6" stroke="var(--accent)" stroke-width="3"/>
+  <text x="350" y="459.6" class="p" style="font-size:26px">Inrush limiter</text>
+  <text x="350" y="491.6" class="s">bypass contact open,</text>
+  <text x="350" y="521.6" class="s">then closed after t ≈ 0.3 s</text>
+  <path d="M230 535.6V561.6" stroke="var(--ink)" stroke-width="3" fill="none"/>
+  <rect x="80" y="561.6" width="300" height="60" rx="5" fill="var(--panel)" stroke="var(--ink)" stroke-width="2.5"/><text x="230" y="600.6" text-anchor="middle" class="s">LED drivers</text>
+  <text x="660" y="244" class="p" style="font-size:26px">Without a limiter</text><path d="M680 250V400H1100" stroke="var(--ink)" stroke-width="2.5" fill="none"/><path d="M690 400L700 400L706 270L760 362L840 354L1090 350" stroke="var(--accent)" stroke-width="4" fill="none" stroke-linejoin="round"/><text x="1100" y="436" text-anchor="end" class="m">time</text><text x="670" y="280" text-anchor="end" class="m">I</text>
+  <text x="660" y="534" class="p" style="font-size:26px">With a limiter</text><path d="M680 540V690H1100" stroke="var(--ink)" stroke-width="2.5" fill="none"/><path d="M690 690L700 690L730 618L830 636L1090 640" stroke="var(--accent)" stroke-width="4" fill="none" stroke-linejoin="round"/><text x="1100" y="726" text-anchor="end" class="m">time</text><text x="670" y="570" text-anchor="end" class="m">I</text>
+  <text x="660" y="780" class="s">Fit one per line that feeds many or large</text>
+  <text x="660" y="810" class="s">switched-mode supplies, not on every circuit.</text>
+  <text x="60" y="868" class="m">Fig. KB-0401 · limiter after the control relay · Concept only, not installation guidance</text>
+</svg>

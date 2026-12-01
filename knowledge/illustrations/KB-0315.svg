@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">KB-0315: A switch where a breaker adds nothing</title>
+  <desc id="desc">Two chains from a 40 A supply breaker through a 10 mm² cable to a stabiliser. In (a) a second 40 A breaker sits in series and gains no selectivity. In (b) a switch-disconnector isolates the cable instead, which the supply breaker already protects.</desc>
+  <style>
+    /*tokens*/:root{--surface:#f7f5f1;--panel:#ffffff;--ink:#202522;--muted:#555c58;--line:#ddd8cf;--accent:#9a4a26;--accent-soft:#f3e2d7;}@media (prefers-color-scheme:dark){:root{--surface:#181b19;--panel:#222624;--ink:#ecebe7;--muted:#b3b6b0;--line:#3a3f3c;--accent:#e8a27e;--accent-soft:#3a2a21;}}/*end-tokens*/
+    text{fill:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+    .h{font-size:38px;font-weight:700} .s{font-size:24px;font-weight:500} .p{font-size:28px;font-weight:700}
+    .m{font-size:22px;font-weight:600;fill:var(--muted)} .n{font-size:22px;font-weight:700}
+  </style>
+  <rect width="1200" height="900" fill="var(--surface)"/>
+  <text x="60" y="58" class="m">Elecivo · KB-0315</text>
+  <text x="1140" y="58" class="m" text-anchor="end">DRAFT • UNVERIFIED</text>
+  <text x="60" y="118" class="h">A switch where a breaker adds nothing</text>
+  <path d="M60 140H1140" stroke="var(--ink)" stroke-width="2"/>
+  <path d="M600 170V760" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="8 8"/>
+  <g transform="translate(230 190) scale(1.6)" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path vector-effect="non-scaling-stroke" d="M0 0L0 10M-2 11L2 11M2 5L-2 9M-2 5L2 9M-5 10L0 30M0 30V33H6V40H0V42M0 42A5 4 0 0 1 0 50M0 50L0 56" fill="none"/></g>
+  <text x="280" y="234.8" class="p" style="font-size:26px">Supply breaker</text>
+  <text x="280" y="260.8" class="s">40 A</text>
+  <path d="M230 279.6V315.6" stroke="var(--ink)" stroke-width="3" fill="none"/>
+  <text x="252" y="305.6" class="s">10 mm² cable</text>
+  <g transform="translate(230 315.6) scale(1.6)" stroke="var(--accent)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path vector-effect="non-scaling-stroke" d="M0 0L0 10M-2 11L2 11M2 5L-2 9M-2 5L2 9M-5 10L0 30M0 30V33H6V40H0V42M0 42A5 4 0 0 1 0 50M0 50L0 56" fill="none"/></g>
+  <text x="280" y="360.40000000000003" class="p" style="font-size:26px">Breaker</text>
+  <text x="280" y="386.40000000000003" class="s">40 A</text>
+  <path d="M230 405.20000000000005V441.20000000000005" stroke="var(--ink)" stroke-width="3" fill="none"/>
+  <rect x="80" y="441.20000000000005" width="300" height="60" rx="5" fill="var(--panel)" stroke="var(--ink)" stroke-width="2.5"/><text x="230" y="480.20000000000005" text-anchor="middle" class="s">Stabiliser</text>
+  <g transform="translate(830 190) scale(1.6)" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path vector-effect="non-scaling-stroke" d="M0 0L0 10M-2 11L2 11M2 5L-2 9M-2 5L2 9M-5 10L0 30M0 30V33H6V40H0V42M0 42A5 4 0 0 1 0 50M0 50L0 56" fill="none"/></g>
+  <text x="880" y="234.8" class="p" style="font-size:26px">Supply breaker</text>
+  <text x="880" y="260.8" class="s">40 A</text>
+  <path d="M830 279.6V315.6" stroke="var(--ink)" stroke-width="3" fill="none"/>
+  <text x="852" y="305.6" class="s">10 mm² cable</text>
+  <g transform="translate(830 315.6) scale(1.6)" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path vector-effect="non-scaling-stroke" d="M0 0L0 10M-5 10L0 30M-5 10L5 10M0 30L0 40" fill="none"/></g>
+  <text x="880" y="355.6" class="p" style="font-size:26px">Switch-disconnector</text>
+  <path d="M830 379.6V415.6" stroke="var(--ink)" stroke-width="3" fill="none"/>
+  <rect x="680" y="415.6" width="300" height="60" rx="5" fill="var(--panel)" stroke="var(--ink)" stroke-width="2.5"/><text x="830" y="454.6" text-anchor="middle" class="s">Stabiliser</text>
+  <text x="60" y="600" class="p" style="fill:var(--accent)">(a) Wrong: no selectivity gained</text>
+  <text x="680" y="600" class="p">(b) Correct: a switch is enough</text>
+  <text x="60" y="650" class="s">A second 40 A breaker in series adds</text>
+  <text x="60" y="682" class="s">nothing over the supply breaker.</text>
+  <text x="680" y="650" class="s">The supply breaker already protects</text>
+  <text x="680" y="682" class="s">the cable; the switch only isolates it.</text>
+  <text x="60" y="868" class="m">Fig. KB-0315 · 40 A supply breaker, 10 mm² cable, stabiliser · Concept only, not installation guidance</text>
+</svg>

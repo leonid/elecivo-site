@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">KB-0325: Connecting a sub-board</title>
+  <desc id="desc">A main board breaker, sized so Ib is at most In and In at most Iz, feeds a radial L, N and PE cable to a sub-board. The sub-board has a switch-disconnector as incomer rather than a second breaker, then its own 30 mA RCD or RCBOs and its final breakers.</desc>
+  <style>
+    /*tokens*/:root{--surface:#f7f5f1;--panel:#ffffff;--ink:#202522;--muted:#555c58;--line:#ddd8cf;--accent:#9a4a26;--accent-soft:#f3e2d7;}@media (prefers-color-scheme:dark){:root{--surface:#181b19;--panel:#222624;--ink:#ecebe7;--muted:#b3b6b0;--line:#3a3f3c;--accent:#e8a27e;--accent-soft:#3a2a21;}}/*end-tokens*/
+    text{fill:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+    .h{font-size:38px;font-weight:700} .s{font-size:24px;font-weight:500} .p{font-size:28px;font-weight:700}
+    .m{font-size:22px;font-weight:600;fill:var(--muted)} .n{font-size:22px;font-weight:700}
+  </style>
+  <rect width="1200" height="900" fill="var(--surface)"/>
+  <text x="60" y="58" class="m">Elecivo · KB-0325</text>
+  <text x="1140" y="58" class="m" text-anchor="end">DRAFT • UNVERIFIED</text>
+  <text x="60" y="118" class="h">Connecting a sub-board</text>
+  <path d="M60 140H1140" stroke="var(--ink)" stroke-width="2"/>
+  <rect x="80" y="168" width="300" height="60" rx="5" fill="var(--panel)" stroke="var(--ink)" stroke-width="2.5"/><text x="230" y="207" text-anchor="middle" class="s">Main board</text>
+  <path d="M230 228V250" stroke="var(--ink)" stroke-width="3" fill="none"/>
+  <g transform="translate(230 250) scale(1.6)" stroke="var(--accent)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path vector-effect="non-scaling-stroke" d="M0 0L0 10M-2 11L2 11M2 5L-2 9M-2 5L2 9M-5 10L0 30M0 30V33H6V40H0V42M0 42A5 4 0 0 1 0 50M0 50L0 56" fill="none"/></g>
+  <text x="280" y="294.8" class="p" style="font-size:26px">Own breaker in the board above</text>
+  <text x="280" y="320.8" class="s">Ib ≤ In ≤ Iz</text>
+  <path d="M230 339.6V409.6" stroke="var(--ink)" stroke-width="3" fill="none"/>
+  <text x="252" y="382.6" class="s">L + N + PE cable, radial</text>
+  <g transform="translate(230 409.6) scale(1.6)" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path vector-effect="non-scaling-stroke" d="M0 0L0 10M-5 10L0 30M-5 10L5 10M0 30L0 40" fill="none"/></g>
+  <text x="280" y="441.6" class="p" style="font-size:26px">Switch-disconnector as incomer</text>
+  <text x="280" y="467.6" class="s">rated at least that breaker, not a breaker</text>
+  <path d="M230 473.6V497.6" stroke="var(--ink)" stroke-width="3" fill="none"/>
+  <g transform="translate(230 497.6) scale(1.6)" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path vector-effect="non-scaling-stroke" d="M0 0L0 10M-5 10L0 30M0 30L0 40" fill="none"/><path vector-effect="non-scaling-stroke" d="M-2.5 20L-2.5 20" fill="none" stroke-dasharray="5 4"/><path vector-effect="non-scaling-stroke" d="M-6 35A6 2 0 1 0 6 35A6 2 0 1 0 -6 35" fill="none"/><path vector-effect="non-scaling-stroke" d="M-2.5 20L-8 20M-8 20L-8 35M-8 35L-6 35" fill="none" stroke-dasharray="5 4"/></g>
+  <text x="280" y="529.6" class="p" style="font-size:26px">30 mA RCD or RCBOs</text>
+  <text x="280" y="555.6" class="s">for its own final circuits</text>
+  <path d="M230 561.6V585.6" stroke="var(--ink)" stroke-width="3" fill="none"/>
+  <g transform="translate(230 585.6) scale(1.6)" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path vector-effect="non-scaling-stroke" d="M0 0L0 10M-2 11L2 11M2 5L-2 9M-2 5L2 9M-5 10L0 30M0 30V33H6V40H0V42M0 42A5 4 0 0 1 0 50M0 50L0 56" fill="none"/></g>
+  <text x="280" y="638.4" class="p" style="font-size:26px">Final breakers</text>
+  <text x="780" y="330" class="s">N and PE stay separate from the</text>
+  <text x="780" y="362" class="s">board above onwards and are never</text>
+  <text x="780" y="394" class="s">joined again.</text>
+  <text x="780" y="470" class="s">Check voltage drop and loop</text>
+  <text x="780" y="502" class="s">impedance from the origin to the</text>
+  <text x="780" y="534" class="s">furthest point, and selectivity</text>
+  <text x="780" y="566" class="s">against the feeder breaker.</text>
+  <text x="60" y="868" class="m">Fig. KB-0325 · main board breaker, radial cable, sub-board incomer · Concept only, not installation guidance</text>
+</svg>

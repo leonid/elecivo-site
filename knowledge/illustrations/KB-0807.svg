@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">KB-0807: An RCBO where one fault must not cut the rest</title>
+  <desc id="desc">Two boards feeding outdoor sockets, outdoor lights and a boiler pump. In (a) one shared RCD: water in a socket trips it and all three go dark. In (b) three RCBOs: only the socket circuit is open.</desc>
+  <style>
+    /*tokens*/:root{--surface:#f7f5f1;--panel:#ffffff;--ink:#202522;--muted:#555c58;--line:#ddd8cf;--accent:#9a4a26;--accent-soft:#f3e2d7;}@media (prefers-color-scheme:dark){:root{--surface:#181b19;--panel:#222624;--ink:#ecebe7;--muted:#b3b6b0;--line:#3a3f3c;--accent:#e8a27e;--accent-soft:#3a2a21;}}/*end-tokens*/
+    text{fill:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+    .h{font-size:38px;font-weight:700} .s{font-size:24px;font-weight:500} .p{font-size:28px;font-weight:700}
+    .m{font-size:22px;font-weight:600;fill:var(--muted)} .n{font-size:22px;font-weight:700}
+  </style>
+  <rect width="1200" height="900" fill="var(--surface)"/>
+  <text x="60" y="58" class="m">Elecivo · KB-0807</text>
+  <text x="1140" y="58" class="m" text-anchor="end">DRAFT • UNVERIFIED</text>
+  <text x="60" y="118" class="h">An RCBO where one fault must not cut the rest</text>
+  <path d="M60 140H1140" stroke="var(--ink)" stroke-width="2"/>
+  <path d="M600 170V780" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="8 8"/>
+  <path d="M80 200H520" fill="none" stroke="var(--ink)" stroke-width="5"/>
+  <text x="80" y="180" class="s">supply</text>
+  <path d="M300 200V216" fill="none" stroke="var(--muted)" stroke-width="3"/>
+  <g transform="translate(300 216) scale(1.8)" stroke="var(--muted)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path vector-effect="non-scaling-stroke" d="M0 0L0 10M-5 10L0 30M0 30L0 40" fill="none"/><path vector-effect="non-scaling-stroke" d="M-2.5 20L-2.5 20" fill="none" stroke-dasharray="5 4"/><path vector-effect="non-scaling-stroke" d="M-6 35A6 2 0 1 0 6 35A6 2 0 1 0 -6 35" fill="none"/><path vector-effect="non-scaling-stroke" d="M-2.5 20L-8 20M-8 20L-8 35M-8 35L-6 35" fill="none" stroke-dasharray="5 4"/></g>
+  <path d="M300 288V312" fill="none" stroke="var(--muted)" stroke-width="3"/>
+  <path d="M140 312H460" fill="none" stroke="var(--muted)" stroke-width="3"/>
+  <path d="M140 312V336" fill="none" stroke="var(--muted)" stroke-width="3"/>
+  <g transform="translate(140 336) scale(1.8)" stroke="var(--muted)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path vector-effect="non-scaling-stroke" d="M0 0L0 10M-2 11L2 11M2 5L-2 9M-2 5L2 9M-5 10L0 30M0 30V33H6V40H0V42M0 42A5 4 0 0 1 0 50M0 50L0 56" fill="none"/></g>
+  <path d="M140 437V472" fill="none" stroke="var(--muted)" stroke-width="3"/>
+  <rect x="78" y="472" width="124" height="76" rx="5" fill="var(--panel)" stroke="var(--muted)" stroke-width="2.5"/><text x="140" y="504" text-anchor="middle" class="s" style="fill:var(--muted)">Outdoor</text><text x="140" y="532" text-anchor="middle" class="s" style="fill:var(--muted)">sockets</text>
+  <path d="M300 312V336" fill="none" stroke="var(--muted)" stroke-width="3"/>
+  <g transform="translate(300 336) scale(1.8)" stroke="var(--muted)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path vector-effect="non-scaling-stroke" d="M0 0L0 10M-2 11L2 11M2 5L-2 9M-2 5L2 9M-5 10L0 30M0 30V33H6V40H0V42M0 42A5 4 0 0 1 0 50M0 50L0 56" fill="none"/></g>
+  <path d="M300 437V472" fill="none" stroke="var(--muted)" stroke-width="3"/>
+  <rect x="238" y="472" width="124" height="76" rx="5" fill="var(--panel)" stroke="var(--muted)" stroke-width="2.5"/><text x="300" y="504" text-anchor="middle" class="s" style="fill:var(--muted)">Outdoor</text><text x="300" y="532" text-anchor="middle" class="s" style="fill:var(--muted)">lights</text>
+  <path d="M460 312V336" fill="none" stroke="var(--muted)" stroke-width="3"/>
+  <g transform="translate(460 336) scale(1.8)" stroke="var(--muted)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path vector-effect="non-scaling-stroke" d="M0 0L0 10M-2 11L2 11M2 5L-2 9M-2 5L2 9M-5 10L0 30M0 30V33H6V40H0V42M0 42A5 4 0 0 1 0 50M0 50L0 56" fill="none"/></g>
+  <path d="M460 437V472" fill="none" stroke="var(--muted)" stroke-width="3"/>
+  <rect x="398" y="472" width="124" height="76" rx="5" fill="var(--panel)" stroke="var(--muted)" stroke-width="2.5"/><text x="460" y="504" text-anchor="middle" class="s" style="fill:var(--muted)">Boiler</text><text x="460" y="532" text-anchor="middle" class="s" style="fill:var(--muted)">pump</text>
+  <text x="80" y="720" class="s">Water in a socket: all three off.</text>
+  <path d="M680 200H1120" fill="none" stroke="var(--ink)" stroke-width="5"/>
+  <text x="680" y="180" class="s">supply</text>
+  <path d="M740 200V224" fill="none" stroke="var(--accent)" stroke-width="3"/>
+  <g transform="translate(740 224) scale(1.8)" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path vector-effect="non-scaling-stroke" d="M0 0L0 10M-2 11L2 11M2 5L-2 9M-2 5L2 9M-5 10L0 30M0 30V33H6V40H0V42M0 42A5 4 0 0 1 0 50M0 50L0 66" fill="none"/><path vector-effect="non-scaling-stroke" d="M-6 63A6 2 0 1 0 6 63A6 2 0 1 0 -6 63" fill="none"/><path vector-effect="non-scaling-stroke" d="M-2.5 20L-8 20M-8 20L-8 63M-8 63L-6 63" fill="none" stroke-dasharray="5 4"/></g>
+  <path d="M740 343V450" fill="none" stroke="var(--accent)" stroke-width="3"/>
+  <rect x="678" y="450" width="124" height="76" rx="5" fill="var(--panel)" stroke="var(--muted)" stroke-width="2.5"/><text x="740" y="482" text-anchor="middle" class="s" style="fill:var(--muted)">Outdoor</text><text x="740" y="510" text-anchor="middle" class="s" style="fill:var(--muted)">sockets</text>
+  <path d="M900 200V224" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <g transform="translate(900 224) scale(1.8)" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path vector-effect="non-scaling-stroke" d="M0 0L0 10M-2 11L2 11M2 5L-2 9M-2 5L2 9M-5 10L0 30M0 30V33H6V40H0V42M0 42A5 4 0 0 1 0 50M0 50L0 66" fill="none"/><path vector-effect="non-scaling-stroke" d="M-6 63A6 2 0 1 0 6 63A6 2 0 1 0 -6 63" fill="none"/><path vector-effect="non-scaling-stroke" d="M-2.5 20L-8 20M-8 20L-8 63M-8 63L-6 63" fill="none" stroke-dasharray="5 4"/></g>
+  <path d="M900 343V450" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <rect x="838" y="450" width="124" height="76" rx="5" fill="var(--panel)" stroke="var(--ink)" stroke-width="2.5"/><text x="900" y="482" text-anchor="middle" class="s" style="fill:var(--ink)">Outdoor</text><text x="900" y="510" text-anchor="middle" class="s" style="fill:var(--ink)">lights</text>
+  <path d="M1060 200V224" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <g transform="translate(1060 224) scale(1.8)" stroke="var(--ink)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"><path vector-effect="non-scaling-stroke" d="M0 0L0 10M-2 11L2 11M2 5L-2 9M-2 5L2 9M-5 10L0 30M0 30V33H6V40H0V42M0 42A5 4 0 0 1 0 50M0 50L0 66" fill="none"/><path vector-effect="non-scaling-stroke" d="M-6 63A6 2 0 1 0 6 63A6 2 0 1 0 -6 63" fill="none"/><path vector-effect="non-scaling-stroke" d="M-2.5 20L-8 20M-8 20L-8 63M-8 63L-6 63" fill="none" stroke-dasharray="5 4"/></g>
+  <path d="M1060 343V450" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <rect x="998" y="450" width="124" height="76" rx="5" fill="var(--panel)" stroke="var(--ink)" stroke-width="2.5"/><text x="1060" y="482" text-anchor="middle" class="s" style="fill:var(--ink)">Boiler</text><text x="1060" y="510" text-anchor="middle" class="s" style="fill:var(--ink)">pump</text>
+  <text x="680" y="720" class="s">Only the socket RCBO is open.</text>
+  <text x="60" y="780" class="p">(a) Wrong: one shared RCD</text>
+  <text x="660" y="780" class="p">(b) Correct: an RCBO each</text>
+  <text x="60" y="868" class="m">Fig. KB-0807 · one shared RCD against one RCBO per circuit · Concept only, not installation guidance</text>
+</svg>

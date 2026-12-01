@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Documents · Elecivo guide</title>
+<meta name="description" content="Packs, drawings, labels, the board wire list, the quotation and your letterhead.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="guide.css">
+<link rel="alternate" hreflang="bg" href="bg/documents.html">
+</head>
+<body>
+<header class="g-header"><a class="g-brand" href="getting-started.html"><img src="../icon.svg" alt="" width="24" height="24">Elecivo guide</a>
+<a class="g-lang" href="bg/documents.html" hreflang="bg" lang="bg">Български</a>
+</header>
+<main>
+<h1>Documents</h1>
+<p class="lead">Every document is built from the project. Nothing is typed twice.</p>
+<nav class="g-toc" aria-label="On this page">
+<p>On this page</p>
+<ol>
+<li><a href="#build">Download documents</a></li>
+<li><a href="#print">CAD files and true-size prints</a></li>
+<li><a href="#labels">Board labels</a></li>
+<li><a href="#wires">Board wire list</a></li>
+<li><a href="#quotation">Number and track the quotation</a></li>
+<li><a href="#letterhead">Your letterhead</a></li>
+<li><a href="#as-built">As-built changes</a></li>
+</ol>
+</nav>
+<section id="build" aria-labelledby="build-title">
+<h2 id="build-title">Download documents</h2>
+<p class="g-purpose"><b class="ui">Documents</b> builds them from a saved revision.</p>
+<ul>
+<li>Built from unsaved changes, a document is marked DRAFT.</li>
+<li>Preview any document, then download PDF, CSV or Excel.</li>
+<li>Or a whole pack: <em>client</em>, <em>site</em>, <em>engineering</em>, <em>procurement</em> or everything.</li>
+<li>The number is the design revision. Site records saved since don't change it.</li>
+</ul>
+<p class="g-tip">Documents come in English, Bulgarian, German or Russian, whatever the app's language.</p>
+</section>
+<section id="print" aria-labelledby="print-title">
+<h2 id="print-title">CAD files and true-size prints</h2>
+<p class="g-purpose">For the drawing office and the workshop.</p>
+<ul>
+<li><b class="ui">DXF</b>, on the device plan and the board: the drawing as a CAD file in millimetres, one layer per plan layer.</li>
+<li><b class="ui">1:1 print</b>, on the board: the drawing at true size over A4 sheets. <b class="ui">Print 1:1</b> on the <b class="ui">Distribution board</b> screen opens it.</li>
+</ul>
+<figure>
+<svg viewBox="0 0 480 290" role="img" aria-labelledby="fig-tiles-t fig-tiles-d">
+<title id="fig-tiles-t">A board printed at 1:1</title>
+<desc id="fig-tiles-d">The board drawing spread over four A4 sheets, A1, A2, B1 and B2. Neighbouring sheets overlap by 10 mm; a dashed line marks where to lay each edge.</desc>
+<rect class="f-line" x="30" y="30" width="210" height="120"/>
+<text class="f-text f-mid f-strong" x="135" y="60">A1</text>
+<rect class="f-line" x="220" y="30" width="210" height="120"/>
+<text class="f-text f-mid f-strong" x="325" y="60">A2</text>
+<rect class="f-line" x="30" y="130" width="210" height="120"/>
+<text class="f-text f-mid f-strong" x="135" y="160">B1</text>
+<rect class="f-line" x="220" y="130" width="210" height="120"/>
+<text class="f-text f-mid f-strong" x="325" y="160">B2</text>
+<rect class="f-accent-line" x="70" y="72" width="330" height="140" rx="6"/>
+<path class="f-dash" d="M230 30 L230 250 M30 140 L430 140"/>
+<text class="f-small f-mid" x="240" y="278">neighbours overlap by 10 mm, dashed lines mark the edge</text>
+</svg>
+<figcaption>The first page is a sheet map. Every sheet is marked with its name, “sheet i of n” and “scale 1:1”.</figcaption>
+</figure>
+<ol class="g-steps">
+<li>Print at 100 %, not “fit to page”.</li>
+<li>Lay the sheets out as the sheet map shows.</li>
+<li>Lay each edge on the dashed line named after that neighbour.</li>
+<li>Hold it against the enclosure.</li>
+</ol>
+</section>
+<section id="labels" aria-labelledby="labels-title">
+<h2 id="labels-title">Board labels</h2>
+<p class="g-purpose"><b class="ui">Board labels and markers</b> starts with label strips at true size.</p>
+<ul>
+<li>Each sticker is as wide as its device: 17.5 mm per module.</li>
+<li>A coloured band shows the kind: lighting yellow, sockets green, appliances red.</li>
+<li>It carries an icon, the rooms, the designation, the circuit and the rating.</li>
+</ul>
+<p>To change a sticker:</p>
+<ol class="g-steps">
+<li>On the <b class="ui">Board</b> tab, switch to <b class="ui">Edit</b> and select the device.</li>
+<li>Open <b class="ui">Label</b>.</li>
+<li>Pick the band colour and icon, or type the text. An empty field shows what the design gives.</li>
+</ol>
+<p class="g-tip">Print at 100 % on label stock. Check it against your enclosure's label carrier before cutting. Cable and terminal markers follow on their own pages.</p>
+</section>
+<section id="wires" aria-labelledby="wires-title">
+<h2 id="wires-title">Board wire list</h2>
+<p class="g-purpose"><b class="ui">Board wire list</b> says what to cut for the links between the board's devices.</p>
+<ul>
+<li>One line per wire, from terminal to terminal: QS1:2 → QD1:1. A terminal bar goes by its hole, N01:1.</li>
+<li>It gives the colour, the cross-section and the length to cut.</li>
+<li>A second table adds the wire up per colour and rounds it up to whole metres: that is what to buy.</li>
+<li>Feeds that a comb busbar carries are not on it.</li>
+</ul>
+<p class="g-tip">Lengths come from the board drawing plus 100 mm for stripping. Check them against your enclosure. The bill of materials buys the jumper wire per colour, in those whole metres.</p>
+</section>
+<section id="quotation" aria-labelledby="quotation-title">
+<h2 id="quotation-title">Number and track the quotation</h2>
+<p class="g-purpose">Your own number, and where the client stands.</p>
+<p>Type your number in the project details under <b class="ui">Quotation no.</b>, e.g. 042/2026. It prints with the revision: “042/2026 · r3”. Without one, the quotation has no number line.</p>
+<ol class="g-steps">
+<li>When the quotation has gone out, click <b class="ui">Mark the quote of r… as sent</b> on the bill of materials.</li>
+<li>When the client answers, click <b class="ui">Accepted</b> or <b class="ui">Rejected</b>.</li>
+</ol>
+<p>The Projects screen shows where each quote stands. This never makes the design unsaved.</p>
+</section>
+<section id="letterhead" aria-labelledby="letterhead-title">
+<h2 id="letterhead-title">Your letterhead</h2>
+<p class="g-purpose">Fill it in once; every document carries it.</p>
+<ol class="g-steps">
+<li>Open <b class="ui">Company profile…</b>. Enter name, address, contact, VAT number, bank details, a footer line, your logo and an accent colour.</li>
+<li>Click <b class="ui">Apply company profile</b> to copy it into the open project.</li>
+<li>Save a revision.</li>
+</ol>
+<p>It also opens from <b class="ui">Company profile (letterhead)…</b> in the project dialog and in <b class="ui">Account &amp; sync</b>.</p>
+</section>
+<section id="as-built" aria-labelledby="as-built-title">
+<h2 id="as-built-title">As-built changes</h2>
+<p class="g-purpose">Record what was built differently from the design.</p>
+<ol class="g-steps">
+<li>On the <b class="ui">Work log</b> screen, open <b class="ui">As-built changes</b>.</li>
+<li>In <b class="ui">Device, circuit or route</b>, pick what changed (or type it). Add the room and why.</li>
+<li>Give the date and who made the change. It is saved at once, so the crew can add one on site.</li>
+<li>Once the design is brought in line and saved, pick that revision under <b class="ui">In design</b>.</li>
+</ol>
+<p>The As-built changes document prints that revision, or <b class="ui">Not yet</b>. Remove an entry made by mistake.</p>
+</section>
+<nav class="g-pager" aria-label="Guide pages">
+<a href="prices.html" rel="prev"><small>Previous</small>Materials and prices</a>
+<a href="account.html" rel="next"><small>Next</small>Account, sync and sharing</a>
+</nav>
+</main>
+</body>
+</html>

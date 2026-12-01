@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Drawing the plan · Elecivo guide</title>
+<meta name="description" content="Rooms, devices, a traced drawing, a quick quote and cable routes.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="guide.css">
+<link rel="alternate" hreflang="bg" href="bg/plan.html">
+</head>
+<body>
+<header class="g-header"><a class="g-brand" href="getting-started.html"><img src="../icon.svg" alt="" width="24" height="24">Elecivo guide</a>
+<a class="g-lang" href="bg/plan.html" hreflang="bg" lang="bg">Български</a>
+</header>
+<main>
+<h1>Drawing the plan</h1>
+<p class="lead">The plan holds the rooms and what goes in them. Cable lengths come from it.</p>
+<nav class="g-toc" aria-label="On this page">
+<p>On this page</p>
+<ol>
+<li><a href="#move">Move around the plan</a></li>
+<li><a href="#rooms">Add rooms</a></li>
+<li><a href="#quick-quote">A quick quote without drawing</a></li>
+<li><a href="#trace">Trace a drawing</a></li>
+<li><a href="#measured">Rooms you measured yourself</a></li>
+<li><a href="#devices">Place devices</a></li>
+<li><a href="#routes">Route the cables</a></li>
+<li><a href="#levels">Houses of several levels</a></li>
+</ol>
+</nav>
+<section id="move" aria-labelledby="move-title">
+<h2 id="move-title">Move around the plan</h2>
+<p class="g-purpose">Open <b class="ui">Plan</b> and click <b class="ui">Edit layout</b>.</p>
+<ul>
+<li>Zoom in with <b class="ui">+</b> under the plan, the <kbd>+</kbd> key, Ctrl / ⌘ + wheel or a trackpad pinch.</li>
+<li>Scroll to move around.</li>
+<li><b class="ui">Fit</b> or <kbd>0</kbd> shows the whole plan again.</li>
+</ul>
+</section>
+<section id="rooms" aria-labelledby="rooms-title">
+<h2 id="rooms-title">Add rooms</h2>
+<p class="g-purpose">Rooms are drawn, then shaped by their corners.</p>
+<ol class="g-steps">
+<li>Pick <b class="ui">+ Room</b>. (On a new, empty plan: <b class="ui">Draw a room</b>.)</li>
+<li>Click an empty part of the plan. A 2 × 2 m room appears, selected.</li>
+<li>Drag its corners to the real shape. Double-click an edge to add a corner.</li>
+<li>Name it and set its type in the room card beside the plan, or under <b class="ui">Rooms &amp; devices</b>.</li>
+</ol>
+<p class="g-tip">The room type decides the typical devices and the bathroom checks.</p>
+<p><b class="ui">Names in other languages</b>, under the rooms table, names each room in English, Bulgarian, German or Russian. A document in that language uses them; empty ones fall back to the typed text.</p>
+<p>Deleting a room asks first. Its devices go with it, and the circuits only they used. A circuit that also serves another room moves there. <b class="ui">Ctrl/⌘+Z</b> undoes it.</p>
+</section>
+<section id="quick-quote" aria-labelledby="quick-quote-title">
+<h2 id="quick-quote-title">A quick quote without drawing</h2>
+<p class="g-purpose">Price a job from the client's description.</p>
+<ol class="g-steps">
+<li>Create the project with <b class="ui">Quick quote</b>.</li>
+<li>In <b class="ui">Rooms &amp; devices</b>, add the rooms with their type and area.</li>
+<li>Click <b class="ui">Typical devices for … empty rooms</b>.</li>
+<li>Check the devices with the client and change what differs.</li>
+</ol>
+<p>Sockets, lights, switches and fixed appliances appear, on circuits that pass the checks. For example:</p>
+<ul>
+<li>a bedroom: a socket per 5 m² (at least 3), a light and a switch;</li>
+<li>a kitchen: 4 worktop sockets, an oven with hob and a dishwasher;</li>
+<li>each fixed appliance and the outdoor sockets: an RCBO of their own. The rest share RCD groups by load, leakage and count.</li>
+</ul>
+<p>In a room already on the plan, devices are laid inside it: lights in the middle, switches by the door, the rest round the walls. Drag them where they really go. One undo takes it all back.</p>
+<p>Cable lengths are estimated from the size of the flat, shown as <b class="ui">≈ 19 m</b> on Circuits. Type a length you know. Or click <b class="ui">Place on plan</b> later: the room goes on the plan with its devices, and routes then measure the cable.</p>
+</section>
+<section id="trace" aria-labelledby="trace-title">
+<h2 id="trace-title">Trace a drawing</h2>
+<p class="g-purpose">Scale the architect's drawing, then draw the rooms over it.</p>
+<ol class="g-steps">
+<li>Under <b class="ui">Drawing &amp; plan size</b>, load the drawing: PNG, JPG, SVG or PDF.</li>
+<li>Click <b class="ui">Calibrate</b>.</li>
+<li>Click both ends of a wall whose length you know, and type it. The plan grows to hold the drawing.</li>
+<li>Add each room with <b class="ui">+ Room</b> and shape it over the drawing.</li>
+</ol>
+<figure>
+<svg viewBox="0 0 480 250" role="img" aria-labelledby="fig-calibrate-t fig-calibrate-d">
+<title id="fig-calibrate-t">Calibrating a drawing</title>
+<desc id="fig-calibrate-d">A traced floor plan. The two ends of one wall are clicked, 1 and 2, and its length, 3600 mm, is typed in.</desc>
+<rect class="f-line" x="40" y="30" width="400" height="150"/>
+<path class="f-line" d="M260 30 L260 180"/>
+<path class="f-line" d="M260 110 L440 110"/>
+<text class="f-small f-mid" x="150" y="110">Kitchen</text>
+<text class="f-small f-mid" x="350" y="75">Bedroom</text>
+<text class="f-small f-mid" x="350" y="150">Bath</text>
+<path class="f-accent-line" d="M40 180 L260 180"/>
+<circle class="f-hi" cx="40" cy="180" r="9"/>
+<text class="f-text f-mid f-strong" x="40" y="185">1</text>
+<circle class="f-hi" cx="260" cy="180" r="9"/>
+<text class="f-text f-mid f-strong" x="260" y="185">2</text>
+<path class="f-line" d="M40 212 L260 212"/>
+<path class="f-line" d="M40 204 L40 220"/>
+<path class="f-line" d="M260 204 L260 220"/>
+<text class="f-text f-mid f-strong" x="150" y="240">type 3600 mm</text>
+</svg>
+<figcaption>One known wall is enough to scale the whole drawing to millimetres.</figcaption>
+</figure>
+<p class="g-tip">Room areas follow the outlines you draw.</p>
+</section>
+<section id="measured" aria-labelledby="measured-title">
+<h2 id="measured-title">Rooms you measured yourself</h2>
+<p class="g-purpose">Type the walls and angles as measured.</p>
+<ul>
+<li>Select a room. Type its walls and corner angles in order.</li>
+<li>The closing wall is calculated. A gap there shows a measuring error.</li>
+<li><b class="ui">Room at corner A</b> X / Y moves the whole room with its devices, doors and fixtures.</li>
+<li>A single corner's X / Y moves only that corner.</li>
+</ul>
+<ol class="g-steps">
+<li>For a curved wall, press <b class="ui">Arc…</b> under the walls. Pick <b class="ui">From corner</b> and <b class="ui">To corner</b>.</li>
+<li>Type the <b class="ui">Radius (mm)</b> and the <b class="ui">Segments</b>. Choose which way it <b class="ui">Bows</b>.</li>
+<li><b class="ui">Apply</b> replaces the corners between them with points on the arc.</li>
+</ol>
+<p class="g-tip">Pick the same corners again to read the radius back and change it.</p>
+</section>
+<section id="devices" aria-labelledby="devices-title">
+<h2 id="devices-title">Place devices</h2>
+<p class="g-purpose">Click a device into a room. Its circuit is suggested.</p>
+<ol class="g-steps">
+<li>Pick <b class="ui">+ Socket</b>, <b class="ui">+ Light</b>, <b class="ui">+ Switch</b> or <b class="ui">+ Appliance outlet</b>.</li>
+<li>Click inside a room.</li>
+<li>Drag to move it. Arrow keys nudge it.</li>
+</ol>
+<ul>
+<li>A socket or switch clicked within half a metre of a wall goes onto the wall.</li>
+<li>Drags snap to 10 mm. Sockets and switches snap to a wall face within 200 mm.</li>
+<li>The variant picks the accessory: a two-way, intermediate or two-gang switch, a dimmer, a double or IP44 socket, an EV charger.</li>
+<li>A socket in a bathroom or outdoors starts as IP44.</li>
+<li>Shift + click, or Shift + drag a box, selects several devices. On a tablet, tap <b class="ui">Select several</b> first. Set their circuit, state or height at once, drag or nudge them together, or remove them.</li>
+</ul>
+<p class="g-tip">Add doors, windows, baths and showers too. The bathroom zones are checked against them.</p>
+</section>
+<section id="routes" aria-labelledby="routes-title">
+<h2 id="routes-title">Route the cables</h2>
+<p class="g-purpose">Routes give real cable lengths, drops included.</p>
+<ol class="g-steps">
+<li>In <b class="ui">Select &amp; move</b>, drag the board marker <b class="ui">DB-01</b> to where the board really is. Every route starts there.</li>
+<li>Pick <b class="ui">Cable route</b> and click a device to see its circuit's route.</li>
+<li>Click <b class="ui">Create routes for all circuits</b> to plan them along the walls.</li>
+</ol>
+<p>In a panel building, load-bearing walls may not be chased across. Tick <b class="ui">Panel building</b> in <b class="ui">Project settings</b>. Socket and appliance circuits then run in the floor and rise to each device. Lighting stays in the ceiling. A circuit set back to chased is flagged.</p>
+</section>
+<section id="levels" aria-labelledby="levels-title">
+<h2 id="levels-title">Houses of several levels</h2>
+<p class="g-purpose">Draw each storey over the same plan.</p>
+<ol class="g-steps">
+<li>On Plan, click <b class="ui">Add level</b>. Name the level the plan has now and the new one, then <b class="ui">Add level</b>.</li>
+<li>The plan shows the new level, empty. Draw its rooms where they are above the ones below.</li>
+<li>Pick another storey in <b class="ui">Level</b> above the plan. <b class="ui">Level settings</b> sets its name, floor level and ceiling height.</li>
+</ol>
+<ul>
+<li>Rooms of different levels may lie over each other. Overlaps, bathroom zones and devices are checked on each level alone.</li>
+<li>The board hangs on the first level. To hang it on another, show that level, open <b class="ui">Level settings</b> and click <b class="ui">Put the board on this level</b>. A circuit with a device on another level is routed through a riser; without one it keeps the length typed on Circuits.</li>
+<li>On <b class="ui">Rooms &amp; devices</b>, the level column moves a room to another level.</li>
+<li><b class="ui">Remove level</b> works only on an empty level.</li>
+<li>Documents print each plan once per level.</li>
+</ul>
+<p>A riser is where cables go from one level to another.</p>
+<ol class="g-steps">
+<li>Click <b class="ui">Edit layout</b>, then <b class="ui">+ Riser</b>. Click where the cables go up or down. The riser joins the level shown and the next one.</li>
+<li>In its panel, tick the levels it joins. Drag it in <b class="ui">Select &amp; move</b>.</li>
+</ol>
+<ul>
+<li>The riser shows on every level it joins, labelled with the level its cables go to.</li>
+<li>Routes to another level go through the nearest riser. Their length adds the height from floor to floor.</li>
+<li>The route plan of each level draws its part of the route. The cable journal names the riser.</li>
+</ul>
+</section>
+<nav class="g-pager" aria-label="Guide pages">
+<a href="basics.html" rel="prev"><small>Previous</small>Projects and revisions</a>
+<a href="circuits.html" rel="next"><small>Next</small>Circuits and checks</a>
+</nav>
+</main>
+</body>
+</html>

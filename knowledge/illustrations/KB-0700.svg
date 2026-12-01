@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">KB-0700: Design the board before pulling cable</title>
+  <desc id="desc">Two flows. In (a) the enclosure is bought and built in, cables are pulled as they come and circuits decided while pulling, ending with nine cables on one breaker. In (b) loads give the cable list, then protection on each cable, then the board layout, and only then the enclosure, parts list and labels.</desc>
+  <style>
+    /*tokens*/:root{--surface:#f7f5f1;--panel:#ffffff;--ink:#202522;--muted:#555c58;--line:#ddd8cf;--accent:#9a4a26;--accent-soft:#f3e2d7;}@media (prefers-color-scheme:dark){:root{--surface:#181b19;--panel:#222624;--ink:#ecebe7;--muted:#b3b6b0;--line:#3a3f3c;--accent:#e8a27e;--accent-soft:#3a2a21;}}/*end-tokens*/
+    text{fill:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+    .h{font-size:38px;font-weight:700} .s{font-size:24px;font-weight:500} .p{font-size:28px;font-weight:700}
+    .m{font-size:22px;font-weight:600;fill:var(--muted)} .n{font-size:22px;font-weight:700}
+  </style>
+  <rect width="1200" height="900" fill="var(--surface)"/>
+  <text x="60" y="58" class="m">Elecivo · KB-0700</text>
+  <text x="1140" y="58" class="m" text-anchor="end">DRAFT • UNVERIFIED</text>
+  <text x="60" y="118" class="h">Design the board before pulling cable</text>
+  <path d="M60 140H1140" stroke="var(--ink)" stroke-width="2"/>
+  <path d="M600 170V780" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="8 8"/>
+  <rect x="60" y="190" width="460" height="62" rx="5" fill="var(--panel)" stroke="var(--accent)" stroke-width="3.5"/><text x="290" y="230" text-anchor="middle" class="s">Enclosure bought and built in</text>
+  <path d="M290 252V294M278 282L290 294L302 282" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <rect x="60" y="294" width="460" height="62" rx="5" fill="var(--panel)" stroke="var(--accent)" stroke-width="3.5"/><text x="290" y="334" text-anchor="middle" class="s">Cables pulled as they come</text>
+  <path d="M290 356V398M278 386L290 398L302 386" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <rect x="60" y="398" width="460" height="62" rx="5" fill="var(--panel)" stroke="var(--accent)" stroke-width="3.5"/><text x="290" y="438" text-anchor="middle" class="s">Circuits decided while pulling</text>
+  <path d="M290 460V502M278 490L290 502L302 490" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <rect x="60" y="502" width="460" height="62" rx="5" fill="var(--panel)" stroke="var(--accent)" stroke-width="3.5"/><text x="290" y="542" text-anchor="middle" class="s">Nine cables on one breaker</text>
+  <rect x="640" y="190" width="460" height="62" rx="5" fill="var(--panel)" stroke="var(--ink)" stroke-width="2.5"/><text x="870" y="230" text-anchor="middle" class="s">Loads</text>
+  <path d="M870 252V294M858 282L870 294L882 282" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <rect x="640" y="294" width="460" height="62" rx="5" fill="var(--panel)" stroke="var(--ink)" stroke-width="2.5"/><text x="870" y="334" text-anchor="middle" class="s">Cable list</text>
+  <path d="M870 356V398M858 386L870 398L882 386" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <rect x="640" y="398" width="460" height="62" rx="5" fill="var(--panel)" stroke="var(--ink)" stroke-width="2.5"/><text x="870" y="438" text-anchor="middle" class="s">Protection on each cable</text>
+  <path d="M870 460V502M858 490L870 502L882 490" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <rect x="640" y="502" width="460" height="62" rx="5" fill="var(--panel)" stroke="var(--ink)" stroke-width="2.5"/><text x="870" y="542" text-anchor="middle" class="s">Board layout</text>
+  <path d="M870 564V606M858 594L870 606L882 594" fill="none" stroke="var(--ink)" stroke-width="3"/>
+  <rect x="640" y="606" width="460" height="62" rx="5" fill="var(--panel)" stroke="var(--ink)" stroke-width="2.5"/><text x="870" y="646" text-anchor="middle" class="s">Enclosure, parts list, labels</text>
+  <text x="60" y="680" class="p" style="fill:var(--accent)">(a) Wrong: build first</text>
+  <text x="60" y="720" class="s">A box that is too small, cables in a crowd.</text>
+  <text x="640" y="740" class="p">(b) Correct: design first</text>
+  <text x="640" y="780" class="s">Installers lay cables from the cable list.</text>
+  <text x="60" y="868" class="m">Fig. KB-0700 · build first, against design first · Concept only, not installation guidance</text>
+</svg>

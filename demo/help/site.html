@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Site work from a phone · Elecivo guide</title>
+<meta name="description" content="Log work and tests on site, online or not.">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="guide.css">
+<link rel="alternate" hreflang="bg" href="bg/site.html">
+</head>
+<body>
+<header class="g-header"><a class="g-brand" href="getting-started.html"><img src="../icon.svg" alt="" width="24" height="24">Elecivo guide</a>
+<a class="g-lang" href="bg/site.html" hreflang="bg" lang="bg">Български</a>
+</header>
+<main>
+<h1>Site work from a phone</h1>
+<p class="lead">Log the day's work where it happens. No connection needed.</p>
+<nav class="g-toc" aria-label="On this page">
+<p>On this page</p>
+<ol>
+<li><a href="#install">Put Elecivo on the phone</a></li>
+<li><a href="#log">Log work</a></li>
+<li><a href="#tests">Test readings</a></li>
+</ol>
+</nav>
+<section id="install" aria-labelledby="install-title">
+<h2 id="install-title">Put Elecivo on the phone</h2>
+<p class="g-purpose">Once, while online.</p>
+<ol class="g-steps">
+<li>Open the app on the phone and sign in.</li>
+<li>Add it to the home screen from the browser's menu. On an iPhone or iPad: in Safari, Share, then Add to Home Screen.</li>
+</ol>
+<p class="g-tip">It then opens like an app, even without a connection.</p>
+</section>
+<section id="log" aria-labelledby="log-title">
+<h2 id="log-title">Log work</h2>
+<p class="g-purpose">Each entry is saved at once.</p>
+<ol class="g-steps">
+<li>Open <b class="ui">Work log</b>.</li>
+<li>No crew yet? The form asks for the first member. Add more under <b class="ui">Crew</b>.</li>
+<li>Pick the crew member (the phone remembers), the task, the quantity and the hours.</li>
+<li>Tick the devices fitted or tested.</li>
+<li>Click <b class="ui">Log work</b>.</li>
+</ol>
+<figure>
+<svg viewBox="0 0 480 120" role="img" aria-labelledby="fig-status-t fig-status-d">
+<title id="fig-status-t">A device on site</title>
+<desc id="fig-status-d">A device goes from planned to installed to tested as the crew logs work.</desc>
+<path class="f-line" d="M80 45 L222 45"/>
+<path class="f-fill" d="M228 45 L219 40 L219 50 Z"/>
+<path class="f-line" d="M252 45 L392 45"/>
+<path class="f-fill" d="M398 45 L389 40 L389 50 Z"/>
+<circle class="f-empty" cx="60" cy="45" r="14"/>
+<circle class="f-fill" cx="240" cy="45" r="14"/>
+<circle class="f-dot" cx="420" cy="45" r="14"/>
+<path class="f-check" d="M412 45 L418 51 L429 39"/>
+<text class="f-text f-mid" x="60" y="92">planned</text>
+<text class="f-text f-mid" x="240" y="92">installed</text>
+<text class="f-text f-mid" x="420" y="92">tested</text>
+</svg>
+<figcaption>The plan shows each device as planned, installed or tested.</figcaption>
+</figure>
+<ul>
+<li>Offline, a note at the top says so. Entries wait on the phone and go to the server by themselves.</li>
+<li>The work log compares the hours spent with the planned labour.</li>
+<li>Deliveries go under <b class="ui">Material on site</b>; changes from the design under <b class="ui">As-built changes</b>.</li>
+</ul>
+</section>
+<section id="tests" aria-labelledby="tests-title">
+<h2 id="tests-title">Test readings</h2>
+<p class="g-purpose">Under <b class="ui">Tests</b> on the work log.</p>
+<ol class="g-steps">
+<li>Enter who tested, the instrument and its calibration, and the Ze measured at the origin.</li>
+<li>Enter each circuit's readings: insulation, R1 + R2, Zs, RCD trip time and current, polarity.</li>
+<li>Click <b class="ui">Save</b>. It is recorded at once, offline too.</li>
+</ol>
+<ul>
+<li>Each value is checked as you type. The limit shows in the empty field.</li>
+<li>A later test of a circuit replaces the earlier one.</li>
+<li>A measured Zs replaces the calculated one in the checks; a measured Ze, the stated one.</li>
+<li>The test protocol in Documents prints the readings and their result.</li>
+</ul>
+</section>
+<nav class="g-pager" aria-label="Guide pages">
+<a href="account.html" rel="prev"><small>Previous</small>Account, sync and sharing</a>
+<a href="trouble.html" rel="next"><small>Next</small>When something is off</a>
+</nav>
+</main>
+</body>
+</html>
