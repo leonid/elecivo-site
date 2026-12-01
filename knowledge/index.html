@@ -20,13 +20,13 @@
 </header>
 <main>
   <h1>Notes from practice</h1>
-  <p class="lead">What experienced electricians know about residential installations: common mistakes, good practice and the requirements behind them. These 101 notes are the ones behind the checks Elecivo already makes. Each is our own summary, with links to where it comes from.</p>
+  <p class="lead">What experienced electricians know about residential installations: common mistakes, good practice and the requirements behind them. These 102 notes are the ones behind the checks Elecivo already makes. Each is our own summary, with links to where it comes from.</p>
 <p class="warning" role="note"><strong>Draft.</strong> These notes have not yet been reviewed by an electrical designer, and their standard references are not yet verified. Use them as pointers, not as a source to design from.</p>
   <form id="filters" class="filters" role="search" hidden>
     <label>Search <input id="q" type="search" autocomplete="off"></label>
     <label>Area <select id="area"><option value="">All</option><option value="board">Board</option><option value="bom">Bom</option><option value="cable">Cable</option><option value="circuit">Circuit</option><option value="device">Device</option><option value="documents">Documents</option><option value="labour">Labour</option><option value="protection">Protection</option><option value="room">Room</option><option value="route">Route</option></select></label>
     <label>Kind <select id="kind"><option value="">All</option><option value="anti-pattern">Common mistake</option><option value="practice">Good practice</option><option value="requirement">Requirement</option><option value="solution">Solution</option></select></label>
-    <output id="count" data-total="101" aria-live="polite">101 of 101</output>
+    <output id="count" data-total="102" aria-live="polite">102 of 102</output>
   </form>
   <div class="cards">
   <article id="KB-0001" class="card" data-area="protection" data-kind="anti-pattern">
@@ -125,7 +125,7 @@
   </article>
   <article id="KB-0117" class="card" data-area="room" data-kind="solution">
     <p class="tags"><span class="badge draft">Draft</span> <span class="badge">Solution</span> <span class="badge">Room</span> <a class="id" href="#KB-0117">KB-0117</a></p>
-    <p>A typical modern kitchen needs about 7–10 power circuits: lighting (a second one for LED strips because of their drivers' start-up current), hob, oven, dishwasher, built-in microwave or coffee machine, fridge, worktop sockets, other sockets (hood, waste disposer) and optionally floor heating.</p>
+    <p>In the author's experience a modern kitchen needs several power circuits, often about 7–10 (a figure from practice, not from a standard): lighting (a second one for LED strips because of their drivers' start-up current), hob, oven, dishwasher, built-in microwave or coffee machine, fridge, worktop sockets, other sockets (hood, waste disposer) and optionally floor heating.</p>
     <p class="ref">Checked in Elecivo by <code>ROOM_EQUIPMENT_056</code>, <code>DWELLING_CIRCUITS_057</code>, <code>INRUSH_011</code></p><p class="ref">Based on: <a href="https://cs-cs.net/prokladyvaem-kabeli-po-kvartire" rel="nofollow noopener">source 1</a></p>
   </article>
   <article id="KB-0120" class="card" data-area="documents" data-kind="practice">
@@ -249,6 +249,11 @@
     <p>The usual way to connect a sub-board (garage, floor, outbuilding): its own breaker in the board above, sized for the sub-board's demand and its cable (Ib ≤ In ≤ Iz); a radial L + N + PE cable to it; a switch-disconnector rated at least that breaker as its incomer, not a second breaker; and its own 30 mA RCDs or RCBOs for its final circuits. N and PE stay separate from the board above onwards and are never joined again. Check voltage drop and loop impedance from the origin of the installation through the feeder to the furthest point, and selectivity between the final breakers and the feeder breaker.</p>
     <img class="card-art" src="../knowledge/illustrations/KB-0325.svg" alt="A main board breaker, sized so Ib is at most In and In at most Iz, feeds a radial L, N and PE cable to a sub-board. The sub-board has a switch-disconnector as incomer rather than a second breaker, then its own 30 mA RCD or RCBOs and its final breakers." width="1200" height="900">
     <p class="ref">IEC: IEC 60364-4-43 (overload: In ≤ Iz), IEC 60364-5-54 (PEN not re-formed once split), IEC 60364-5-53 535 (co-ordination of protective devices), clauses to confirm <span class="unverified">(reference not yet verified)</span></p><p class="ref">Checked in Elecivo by <code>CABLE_OVERLOAD_002</code>, <code>BREAKER_CAPACITY_003</code>, <code>SUBBOARD_MAIN_SWITCH_037</code>, <code>VOLTAGE_DROP_001</code>, <code>LOOP_IMPEDANCE_007</code>, <code>FEEDER_SELECTIVITY_038</code></p><p class="ref">Based on: <a href="https://cs-cs.net/etajniye-shhity-dlya-kottedja-ekonomiya" rel="nofollow noopener">source 1</a>, <a href="https://cs-cs.net/selectivnost-zametki" rel="nofollow noopener">source 2</a>, <a href="https://cs-cs.net/pochemu-xoroshij-shhit-ne-mozhet-byt-malenkim" rel="nofollow noopener">source 3</a></p>
+  </article>
+  <article id="KB-0400" class="card" data-area="device" data-kind="practice">
+    <p class="tags"><span class="badge draft">Draft</span> <span class="badge">Good practice</span> <span class="badge">Device</span> <a class="id" href="#KB-0400">KB-0400</a></p>
+    <p>Switched-mode power supplies (LED lamps, LED-strip drivers, chargers, electronic ballasts) charge an input capacitor at switch-on and draw a short current surge many times their running current; it grows with the number and size of supplies on one line. Besides tripping breakers, it welds relay contacts and burns the contacts of ordinary wall switches, so switching contacts must be chosen for this surge, not for the running current.</p>
+    <p class="ref">Checked in Elecivo by <code>SWITCHING_CARRIER_061</code>, <code>INRUSH_011</code></p><p class="ref">Based on: <a href="https://cs-cs.net/rele-ogranicheniya-puskovyx-tokov-led-lamp" rel="nofollow noopener">source 1</a>, <a href="https://cs-cs.net/ostorozhno-svetodiody-pitanie-led-lamp" rel="nofollow noopener">source 2</a></p>
   </article>
   <article id="KB-0401" class="card" data-area="protection" data-kind="solution">
     <p class="tags"><span class="badge draft">Draft</span> <span class="badge">Solution</span> <span class="badge">Protection</span> <a class="id" href="#KB-0401">KB-0401</a></p>
@@ -378,7 +383,7 @@
   <article id="KB-0805" class="card" data-area="protection" data-kind="practice">
     <p class="tags"><span class="badge draft">Draft</span> <span class="badge">Good practice</span> <span class="badge">Protection</span> <a class="id" href="#KB-0805">KB-0805</a></p>
     <p>Use Type A residual-current devices on every circuit except those that feed only plain resistive heating (such as floor heating): electronic loads, including LED drivers, can leak pulsating DC, which a Type AC device does not detect.</p>
-    <p class="ref">IEC: IEC 60364-5-53:2019, 531.2.3 (choice of RCD type; formerly cited as 531.3.3), clause to confirm <span class="unverified">(reference not yet verified)</span></p><p class="ref">Based on: <a href="https://cs-cs.net/abb-module-series" rel="nofollow noopener">source 1</a></p>
+    <p class="ref">IEC: IEC 60364-5-53:2019, 531.2.3 (choice of RCD type; formerly cited as 531.3.3), clause to confirm <span class="unverified">(reference not yet verified)</span></p><p class="ref">Checked in Elecivo by <code>RCD_SENSITIVITY_036</code></p><p class="ref">Based on: <a href="https://cs-cs.net/abb-module-series" rel="nofollow noopener">source 1</a></p>
   </article>
   <article id="KB-0807" class="card" data-area="protection" data-kind="practice">
     <p class="tags"><span class="badge draft">Draft</span> <span class="badge">Good practice</span> <span class="badge">Protection</span> <a class="id" href="#KB-0807">KB-0807</a></p>
@@ -425,7 +430,7 @@
   <article id="KB-0902" class="card" data-area="protection" data-kind="anti-pattern">
     <p class="tags"><span class="badge draft">Draft</span> <span class="badge">Common mistake</span> <span class="badge">Protection</span> <a class="id" href="#KB-0902">KB-0902</a></p>
     <p>A 100 mA or 300 mA RCD at the incomer protects against fire from earth leakage, not people. Fitted as the only residual-current device of a flat whose old final circuits are kept, it leaves them without protection against shock; they still need a 30 mA device.</p>
-    <p class="ref">IEC: IEC 60364-4-41, 411.3.3 (additional protection by RCD with IΔn ≤ 30 mA for socket-outlets up to 32 A) — clause to confirm <span class="unverified">(reference not yet verified)</span></p><p class="ref">Based on: <a href="https://cs-cs.net/etaj-sh-uzo-oshibka-podklucheniya" rel="nofollow noopener">source 1</a>, <a href="https://cs-cs.net/uzo-view" rel="nofollow noopener">source 2</a></p>
+    <p class="ref">IEC: IEC 60364-4-41, 411.3.3 (additional protection by RCD with IΔn ≤ 30 mA for socket-outlets up to 32 A) — clause to confirm <span class="unverified">(reference not yet verified)</span></p><p class="ref">Checked in Elecivo by <code>RCD_SENSITIVITY_036</code></p><p class="ref">Based on: <a href="https://cs-cs.net/etaj-sh-uzo-oshibka-podklucheniya" rel="nofollow noopener">source 1</a>, <a href="https://cs-cs.net/uzo-view" rel="nofollow noopener">source 2</a></p>
   </article>
   <article id="KB-0903" class="card" data-area="protection" data-kind="practice">
     <p class="tags"><span class="badge draft">Draft</span> <span class="badge">Good practice</span> <span class="badge">Protection</span> <a class="id" href="#KB-0903">KB-0903</a></p>
@@ -444,8 +449,8 @@
   </article>
   <article id="KB-1012" class="card" data-area="protection" data-kind="requirement">
     <p class="tags"><span class="badge draft">Draft</span> <span class="badge">Requirement</span> <span class="badge">Protection</span> <a class="id" href="#KB-1012">KB-1012</a></p>
-    <p>In a TT installation the incoming neutral is not earthed locally, so on a supply fault it can rise to any voltage; put RCDs on every circuit, and keep the N bar and PE bar separate with no link between them. The author regards TN-C-S as more forgiving, with RCDs optional on some dry-room circuits, which IEC practice does not support for socket circuits.</p>
-    <p class="ref">IEC: IEC 60364-4-41, 411.5 (TT: RCD protection, RA × IΔn ≤ 50 V) and 411.3.3 <span class="unverified">(reference not yet verified)</span></p><p class="ref">Based on: <a href="https://cs-cs.net/vru-vvod-zazeml" rel="nofollow noopener">source 1</a></p>
+    <p>In a TT installation the incoming neutral is not earthed locally, so on a supply fault it can rise to any voltage: put RCDs on every circuit, and keep the N bar and PE bar separate with no link between them. Under every earthing system, socket circuits up to 32 A still need 30 mA RCDs.</p>
+    <p class="ref">IEC: IEC 60364-4-41, 411.5 (TT: RCD protection, RA × IΔn ≤ 50 V) and 411.3.3 <span class="unverified">(reference not yet verified)</span></p><p class="ref">Checked in Elecivo by <code>TT_FAULT_PROTECTION_017</code>, <code>RCD_SENSITIVITY_036</code></p><p class="ref">Based on: <a href="https://cs-cs.net/vru-vvod-zazeml" rel="nofollow noopener">source 1</a></p>
   </article>
   <article id="KB-1101" class="card" data-area="board" data-kind="practice">
     <p class="tags"><span class="badge draft">Draft</span> <span class="badge">Good practice</span> <span class="badge">Board</span> <a class="id" href="#KB-1101">KB-1101</a></p>
@@ -537,12 +542,12 @@
   <article id="KB-1308" class="card" data-area="board" data-kind="practice">
     <p class="tags"><span class="badge draft">Draft</span> <span class="badge">Good practice</span> <span class="badge">Board</span> <a class="id" href="#KB-1308">KB-1308</a></p>
     <p>A large flat with a three-phase supply, dozens of cables, load shedding and always-on sections needs much more board space than a typical 72-module enclosure; when the wall space is not there, split it into an incoming / power-management board and a separate distribution board.</p>
-    <p class="ref">Based on: <a href="https://cs-cs.net/silovye-shhity-dlya-kvartiry-novaya-markirovka" rel="nofollow noopener">source 1</a></p>
+    <p class="ref">Checked in Elecivo by <code>FEEDER_SELECTIVITY_038</code>, <code>SUBBOARD_MAIN_SWITCH_037</code></p><p class="ref">Based on: <a href="https://cs-cs.net/silovye-shhity-dlya-kvartiry-novaya-markirovka" rel="nofollow noopener">source 1</a></p>
   </article>
   <article id="KB-1309" class="card" data-area="protection" data-kind="practice">
     <p class="tags"><span class="badge draft">Draft</span> <span class="badge">Good practice</span> <span class="badge">Protection</span> <a class="id" href="#KB-1309">KB-1309</a></p>
     <p>Use Type A RCDs (or better) for socket and appliance circuits: modern appliances with electronics can produce pulsating DC fault currents that a Type AC device may not detect.</p>
-    <p class="ref">IEC: IEC 60364-5-53:2019, 531.2.3 (RCD types; formerly cited as 531.3.3), clause to confirm <span class="unverified">(reference not yet verified)</span></p><p class="ref">Based on: <a href="https://cs-cs.net/silovye-shhity-dlya-kvartiry-novaya-markirovka" rel="nofollow noopener">source 1</a></p>
+    <p class="ref">IEC: IEC 60364-5-53:2019, 531.2.3 (RCD types; formerly cited as 531.3.3), clause to confirm <span class="unverified">(reference not yet verified)</span></p><p class="ref">Checked in Elecivo by <code>RCD_SENSITIVITY_036</code></p><p class="ref">Based on: <a href="https://cs-cs.net/silovye-shhity-dlya-kvartiry-novaya-markirovka" rel="nofollow noopener">source 1</a></p>
   </article>
   <article id="KB-1314" class="card" data-area="bom" data-kind="practice">
     <p class="tags"><span class="badge draft">Draft</span> <span class="badge">Good practice</span> <span class="badge">Bom</span> <a class="id" href="#KB-1314">KB-1314</a></p>
